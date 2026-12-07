@@ -1,0 +1,6 @@
+<map id="jvm::ClassFile::cpDescription" name="jvm::ClassFile::cpDescription">
+<area shape="rect" id="Node000001" title="Descreve uma entrada do pool seguindo as referências até o texto." alt="" coords="5,29,216,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="77,31,70,21,74,11,88,5,111,3,139,6,150,16,147,20,137,11,111,8,89,10,78,15,75,20,82,28"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#ae2042a385ad3312bf58df65de217eb97" title="Põe um texto entre aspas, escapando caracteres de controle, para exibir Utf8 e String." alt="" coords="264,29,364,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="216,39,251,39,251,45,216,45"/>
+</map>

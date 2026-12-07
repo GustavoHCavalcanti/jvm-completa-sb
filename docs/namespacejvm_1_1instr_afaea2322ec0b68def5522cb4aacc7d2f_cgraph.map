@@ -1,0 +1,9 @@
+<map id="jvm::instr::returnOp" name="jvm::instr::returnOp">
+<area shape="rect" id="Node000001" title="ireturn, lreturn, freturn, dreturn, areturn, return." alt="" coords="5,55,155,80"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="203,5,341,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,52,208,32,209,37,131,57"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="208,55,336,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="155,65,195,65,195,70,155,70"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="205,104,339,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="131,77,209,98,208,103,129,83"/>
+</map>

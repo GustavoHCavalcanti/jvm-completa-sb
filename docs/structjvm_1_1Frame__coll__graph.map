@@ -1,0 +1,8 @@
+<map id="jvm::Frame" name="jvm::Frame">
+<area shape="rect" id="Node000001" title=" " alt="" coords="30,181,126,207"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1Method.html" title=" " alt="" coords="26,93,130,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,133,81,181,75,181,75,133"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1RuntimeClass.html" title="A ficha da classe na área de métodos." alt="" coords="5,5,151,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,45,81,93,75,93,75,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="166,10,177,18,169,25,151,28,151,23,167,21,172,18,163,14"/>
+</map>

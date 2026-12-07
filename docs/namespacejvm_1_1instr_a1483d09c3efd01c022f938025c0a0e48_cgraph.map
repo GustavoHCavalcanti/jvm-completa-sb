@@ -1,0 +1,66 @@
+<map id="jvm::instr::longMath" name="jvm::instr::longMath">
+<area shape="rect" id="Node000001" title="Aritmética e lógica de long: ladd, lsub, lmul, ldiv, lrem, lneg, lshl, lshr, lushr,..." alt="" coords="5,157,159,183"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aeb8fd2060f2c73de623878a731770ecc" title=" " alt="" coords="458,5,553,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,155,133,98,166,66,206,41,266,20,330,10,391,7,444,9,444,14,391,12,331,15,268,25,208,46,170,70,137,102,93,159"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="221,157,359,183"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,167,207,167,207,173,159,173"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#ad33002f373a5cbacc9487e86dc97108a" title=" " alt="" coords="217,207,363,232"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="137,180,223,201,222,206,136,185"/>
+<area shape="rect" id="Node000007" href="$structjvm_1_1Frame.html#a5f8b6c354bf3f4d93a1ce847484ba54f" title=" " alt="" coords="211,256,369,281"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="103,181,150,210,208,241,229,249,227,254,206,246,147,215,100,185"/>
+<area shape="rect" id="Node000009" href="$structjvm_1_1Frame.html#a9a6e403a07945e182a4527baa16e77b5" title=" " alt="" coords="207,56,373,81"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="103,155,205,98,239,84,241,89,208,103,105,160"/>
+<area shape="rect" id="Node000010" href="$structjvm_1_1Frame.html#ab6029afb5f4176d95920733f2233c87d" title=" " alt="" coords="421,81,589,107"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="143,155,206,142,411,106,412,112,207,147,144,160"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1Vm.html#a9f72824da38308e260d776a06d698c57" title="Cria uma exceção Java e a lança." alt="" coords="215,357,365,383"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="98,181,209,291,267,346,263,350,205,295,94,185"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#ab6e9734be7dba00e3087bbbcebee8f8a" title=" " alt="" coords="462,157,549,183"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="345,204,448,180,449,185,347,209"/>
+<area shape="rect" id="Node000006" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="441,207,569,232"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="363,217,427,217,427,222,363,222"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="345,253,435,232,437,238,347,259"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#ad2dd81f27eb2799dcb184e2ed85c5de9" title=" " alt="" coords="455,256,556,281"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="370,266,441,266,441,271,370,271"/>
+<area shape="poly" id="edge10_Node000009_Node000002" title=" " alt="" coords="344,53,444,30,445,35,346,58"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="374,76,408,80,408,85,373,81"/>
+<area shape="rect" id="Node000011" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="657,81,791,107"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="590,91,643,91,643,97,590,97"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1Vm.html#a19ba29477199a69cb1db6efe060f9707" title="Carrega uma classe na área de métodos no primeiro uso." alt="" coords="431,484,579,509"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="307,381,377,427,460,475,458,480,374,431,304,385"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1Vm.html#a28787eb46e28aa66b31db652c1bb46d7" title="Cria uma String no heap." alt="" coords="867,407,1017,432"/>
+<area shape="poly" id="edge37_Node000012_Node000017" title=" " alt="" coords="366,368,567,374,689,381,811,393,869,402,868,407,810,398,689,387,567,379,365,373"/>
+<area shape="rect" id="Node000027" href="$classjvm_1_1Vm.html#a2ac373c5d5659f265e202170afd3b5c3" title="Cria um objeto de uma classe com todos os campos zerados (instrução new)." alt="" coords="859,357,1025,383"/>
+<area shape="poly" id="edge35_Node000012_Node000027" title=" " alt="" coords="366,367,845,367,845,373,366,373"/>
+<area shape="poly" id="edge31_Node000013_Node000012" title=" " alt="" coords="489,486,419,440,335,392,338,387,421,436,492,481"/>
+<area shape="poly" id="edge21_Node000013_Node000013" title=" " alt="" coords="470,486,463,476,467,466,481,460,505,457,535,461,547,470,544,474,533,466,505,463,483,465,471,470,468,475,475,482"/>
+<area shape="rect" id="Node000014" href="$namespacejvm.html#a09da43d0cfb183a7793b50464738b791" title="Conta os slots ocupados pelos parâmetros de um descritor de método." alt="" coords="663,660,785,685"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="517,508,565,570,599,606,639,638,665,653,663,657,636,643,596,610,561,573,513,511"/>
+<area shape="rect" id="Node000015" href="$namespacejvm.html#a38d3e330398a0922326fcb45e4812714" title="Informa quantos slots de 32 bits um tipo ocupa." alt="" coords="889,661,995,687"/>
+<area shape="poly" id="edge34_Node000013_Node000015" title=" " alt="" coords="521,507,570,550,603,574,638,594,682,610,744,628,876,658,875,663,743,633,681,615,636,599,600,578,567,554,518,511"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1Vm.html#a80d406627bb4e91cde5c93974d6c6dd6" title="Devolve a String única para um texto, usada pelo ldc (literais iguais são o mesmo objeto)." alt="" coords="663,408,785,433"/>
+<area shape="poly" id="edge18_Node000013_Node000016" title=" " alt="" coords="542,481,673,435,674,440,544,486"/>
+<area shape="rect" id="Node000019" href="$namespacejvm_1_1loader.html#a898f23b1e4108aaaae4dff2b6ce0a541" title="Lê do atributo Code o bytecode, max_stack, max_locals e a tabela de exceções (JVMS 4...." alt="" coords="637,509,811,535"/>
+<area shape="poly" id="edge22_Node000013_Node000019" title=" " alt="" coords="580,503,624,508,623,513,579,508"/>
+<area shape="rect" id="Node000023" href="$classjvm_1_1ByteReader.html#a3d5d20e1303cc630409595109dbf8c67" title=" " alt="" coords="1073,523,1228,548"/>
+<area shape="poly" id="edge33_Node000013_Node000023" title=" " alt="" coords="579,487,669,481,781,479,904,482,1026,494,1067,503,1106,515,1104,520,1066,508,1025,499,903,487,781,484,670,487,580,492"/>
+<area shape="rect" id="Node000026" href="$namespacejvm.html#a548d208bc566c2e0eaa1f0478e943b34" title="Converte texto UTF&#45;8 para UTF&#45;16, a codificação das Strings Java." alt="" coords="672,559,776,584"/>
+<area shape="poly" id="edge32_Node000013_Node000026" title=" " alt="" coords="538,507,638,545,662,552,660,557,636,550,536,512"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="786,670,875,671,875,676,786,676"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="786,418,853,417,853,423,786,423"/>
+<area shape="rect" id="Node000018" href="$classjvm_1_1Vm.html#a66660225c6f7db2f4e4c074116d7e9d1" title="Coloca um objeto no fim do heap." alt="" coords="1093,383,1209,408"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="1017,408,1079,401,1079,406,1018,413"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1ByteReader.html#abac79b1a22f8cb26657dc045009d15a3" title=" " alt="" coords="1276,585,1451,611"/>
+<area shape="poly" id="edge23_Node000019_Node000020" title=" " alt="" coords="768,532,859,554,966,569,1075,580,1263,592,1262,598,1074,586,966,575,858,559,766,537"/>
+<area shape="poly" id="edge26_Node000019_Node000023" title=" " alt="" coords="780,532,859,545,942,549,1025,545,1059,542,1060,548,1025,550,942,554,858,550,779,537"/>
+<area shape="rect" id="Node000025" href="$classjvm_1_1ByteReader.html#a53b1b5f790945c08601681a944707300" title=" " alt="" coords="865,509,1019,535"/>
+<area shape="poly" id="edge29_Node000019_Node000025" title=" " alt="" coords="811,519,851,519,851,525,811,525"/>
+<area shape="rect" id="Node000021" href="$classjvm_1_1ByteReader.html#ace5fbcb45f4fb6743241059ed1dd5d6e" title=" " alt="" coords="1499,561,1669,587"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="1451,586,1485,582,1486,587,1451,591"/>
+<area shape="rect" id="Node000022" href="$classjvm_1_1ByteReader.html#adfba8dee778b52d61c92b876e78570ff" title=" " alt="" coords="1717,561,1923,587"/>
+<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="1670,571,1704,571,1704,577,1670,577"/>
+<area shape="rect" id="Node000024" href="$classjvm_1_1ByteReader.html#a13b21db320e74e9819125b94f2679feb" title=" " alt="" coords="1286,529,1441,555"/>
+<area shape="poly" id="edge27_Node000023_Node000024" title=" " alt="" coords="1228,535,1273,536,1273,542,1228,540"/>
+<area shape="poly" id="edge28_Node000024_Node000021" title=" " alt="" coords="1441,551,1486,557,1485,562,1441,556"/>
+<area shape="poly" id="edge30_Node000025_Node000023" title=" " alt="" coords="1020,524,1060,527,1060,532,1019,530"/>
+<area shape="poly" id="edge36_Node000027_Node000018" title=" " alt="" coords="1026,377,1079,384,1079,389,1025,383"/>
+</map>

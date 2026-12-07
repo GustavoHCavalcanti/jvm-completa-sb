@@ -1,0 +1,26 @@
+<map id="jvm::instr::ldc" name="jvm::instr::ldc">
+<area shape="rect" id="Node000001" title="ldc, ldc_w, ldc2_w: empilha uma constante do pool." alt="" coords="5,180,116,205"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a80d406627bb4e91cde5c93974d6c6dd6" title="Devolve a String única para um texto, usada pelo ldc (literais iguais são o mesmo objeto)." alt="" coords="187,5,309,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,179,98,113,127,73,162,40,173,33,176,38,166,44,131,77,103,116,69,181"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="179,55,317,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="69,178,107,134,133,110,163,89,175,83,177,88,165,94,137,114,111,138,73,181"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1ClassFile.html#a59bedc0a40b0bb12a709ce2ac6e94f1a" title=" " alt="" coords="173,104,323,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="90,177,163,146,199,132,201,137,165,151,92,182"/>
+<area shape="rect" id="Node000007" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="390,180,525,205"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="116,190,376,190,376,195,116,195"/>
+<area shape="rect" id="Node000008" href="$structjvm_1_1Frame.html#ab6029afb5f4176d95920733f2233c87d" title=" " alt="" coords="164,205,332,231"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="117,197,151,202,150,207,116,203"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a548d208bc566c2e0eaa1f0478e943b34" title="Converte texto UTF&#45;8 para UTF&#45;16, a codificação das Strings Java." alt="" coords="196,255,300,280"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="87,203,165,240,188,248,187,253,163,244,85,208"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1instr.html#aff768a42aafda8af8d091da26eda9d07" title="Lê um operando de 2 bytes do bytecode." alt="" coords="194,304,302,329"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="74,204,111,246,137,269,165,289,183,298,180,302,163,294,134,273,108,249,70,207"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1ClassFile.html#a8d15d3efe0dd0c9420d33bb07a932a45" title="Texto de uma entrada Utf8 do pool." alt="" coords="175,353,321,379"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="70,204,103,270,131,307,166,340,174,345,171,350,162,344,127,311,99,272,65,207"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a28787eb46e28aa66b31db652c1bb46d7" title="Cria uma String no heap." alt="" coords="382,5,533,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="310,15,368,15,368,21,310,21"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a66660225c6f7db2f4e4c074116d7e9d1" title="Coloca um objeto no fim do heap." alt="" coords="583,5,699,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="533,15,569,15,569,21,533,21"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="332,205,376,200,376,205,333,210"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1ClassFile.html#a4f35e6d316d84f97a3e62d4595d9d83b" title="Acessa uma entrada do pool conferindo índice e tag." alt="" coords="380,353,535,379"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="322,363,366,363,366,369,322,369"/>
+</map>

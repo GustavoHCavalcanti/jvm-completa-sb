@@ -1,0 +1,17 @@
+<map id="jvm::ClassFile::printVerificationType" name="jvm::ClassFile::printVerificationType">
+<area shape="rect" id="Node000001" title="Exibe um verification_type_info do StackMapTable." alt="" coords="1103,24,1357,50"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#ab6093fbfc9979f6309311ff136e90d57" title="Exibe o StackMapTable (Java 6 e 8): um quadro por ponto de desvio." alt="" coords="840,24,1055,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1089,40,1055,40,1055,34,1089,34"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1ClassFile.html#a7ddc3465a2c62c994df074c84a59084f" title="Exibe uma lista de atributos, interpretando os atributos do Java 8." alt="" coords="577,24,792,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="827,40,792,40,792,34,827,34"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ClassFile.html#a8d6f59f1297e389e50261d0080eebd1c" title="Exibe a classe inteira: cabeçalho, pool, flags, hierarquia, campos, métodos e atributos." alt="" coords="108,24,276,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="607,24,529,14,427,8,324,14,247,27,246,22,324,9,427,3,530,9,608,19"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1ClassFile.html#a60616812277c25f0f6b7a118b09c7690" title="Exibe o atributo Code: tamanhos, bytecode, tabela de exceções e atributos internos." alt="" coords="335,24,519,50"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="563,49,519,48,519,43,564,43"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1ClassFile.html#a295b8d24281929cbd9b1cbdf94490c9c" title="Exibe um campo ou método e os seus atributos." alt="" coords="324,74,529,99"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="605,55,494,76,493,71,604,50"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="5,24,60,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,40,60,40,60,34,94,34"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="532,25,577,25,577,31,532,31"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="352,73,253,52,254,47,353,68"/>
+</map>

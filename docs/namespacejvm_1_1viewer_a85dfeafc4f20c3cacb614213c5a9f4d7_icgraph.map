@@ -1,0 +1,10 @@
+<map id="jvm::viewer::accessText" name="jvm::viewer::accessText">
+<area shape="rect" id="Node000001" title="Converte access_flags em palavras." alt="" coords="577,5,756,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#a8d6f59f1297e389e50261d0080eebd1c" title="Exibe a classe inteira: cabeçalho, pool, flags, hierarquia, campos, métodos e atributos." alt="" coords="108,5,276,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="564,21,276,21,276,15,564,15"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ClassFile.html#a295b8d24281929cbd9b1cbdf94490c9c" title="Exibe um campo ou método e os seus atributos." alt="" coords="324,31,529,56"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="564,31,530,35,529,30,564,26"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="310,33,276,30,276,24,311,28"/>
+</map>

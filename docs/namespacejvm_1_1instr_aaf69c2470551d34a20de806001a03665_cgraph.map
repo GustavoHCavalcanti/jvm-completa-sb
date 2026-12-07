@@ -1,0 +1,9 @@
+<map id="jvm::instr::bipush" name="jvm::instr::bipush">
+<area shape="rect" id="Node000001" title="bipush: empilha um byte com sinal como int." alt="" coords="5,31,140,56"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1Frame.html#a80301cfdfed3609e6e327cef4da0d7d2" title=" " alt="" coords="188,31,340,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,41,174,41,174,46,141,46"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a4395d46800871d78bde82e8c58773403" title=" " alt="" coords="404,5,507,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="340,31,390,24,390,29,341,36"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="388,55,523,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="341,50,375,55,374,60,340,56"/>
+</map>

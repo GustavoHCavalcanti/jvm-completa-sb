@@ -1,0 +1,13 @@
+<map id="jvm::instr::sipush" name="jvm::instr::sipush">
+<area shape="rect" id="Node000001" title="sipush: empilha um short com sinal como int." alt="" coords="5,80,140,105"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1Frame.html#a80301cfdfed3609e6e327cef4da0d7d2" title=" " alt="" coords="188,55,340,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,81,174,77,175,82,141,86"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a659e5f5b72d6b3ec466d5ff174baabee" title="Lê um operando de 2 bytes com sinal (deslocamento de desvio)." alt="" coords="211,104,317,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="141,98,197,106,196,111,140,104"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a4395d46800871d78bde82e8c58773403" title=" " alt="" coords="404,5,507,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="313,52,391,32,392,37,315,57"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="388,55,523,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="340,65,374,65,374,70,340,70"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#aff768a42aafda8af8d091da26eda9d07" title="Lê um operando de 2 bytes do bytecode." alt="" coords="401,104,509,129"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="317,114,387,114,387,119,317,119"/>
+</map>

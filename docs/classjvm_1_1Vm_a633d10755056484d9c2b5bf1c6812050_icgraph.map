@@ -1,0 +1,22 @@
+<map id="jvm::Vm::textOf" name="jvm::Vm::textOf">
+<area shape="rect" id="Node000001" title="Acessa o texto de uma String ou StringBuilder." alt="" coords="792,56,919,81"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1lib.html#a6f03aa10a362f35eb5ae14f4ce7c161f" title="Integer.parseInt: sinal opcional e dígitos, conferindo estouro." alt="" coords="609,5,741,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="795,55,721,33,722,28,797,50"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#aaa0450f539fee3ae5047cdd0517f9ebd" title="Registra as funções da biblioteca Java simuladas em C++." alt="" coords="160,81,345,107"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="778,75,346,93,345,87,778,69"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1Vm.html#a3470c5c5955697604db0e73dafd16f2d" title="Converte qualquer referência em texto, como String.valueOf(Object)." alt="" coords="607,132,744,157"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="813,89,707,134,705,129,811,84"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="595,26,499,35,394,53,338,67,289,84,287,79,337,62,393,47,498,30,595,20"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,81,112,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="146,97,112,97,112,91,146,91"/>
+<area shape="poly" id="edge8_Node000005_Node000003" title=" " alt="" coords="593,138,345,108,346,102,594,132"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1Vm.html#a0b624901370d462bde27eee59fd4969e" title="Converte um valor da pilha em texto, como o Java faz no println e na concatenação." alt="" coords="393,157,559,183"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="593,158,559,162,558,157,592,152"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1Vm.html#ac064f82e00c5efdbbd7cb13ee1d74d4b" title="Roda o programa: carrega a classe principal, cria o String[] args e executa main." alt="" coords="407,207,545,232"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="636,166,560,198,525,209,523,204,558,193,634,161"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="424,155,290,109,292,104,425,150"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a4a5c602af1eba5615e61c15c14a9a0d2" title="Ponto de entrada do modo interpretador, chamado pelo main." alt="" coords="180,207,325,232"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="393,222,326,222,326,217,393,217"/>
+<area shape="rect" id="Node000009" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="31,207,86,232"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="166,222,86,222,86,217,166,217"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="jvm::reader::decodeModifiedUtf8" name="jvm::reader::decodeModifiedUtf8">
+<area shape="rect" id="Node000001" title="Converte o Modified UTF&#45;8 do .class para UTF&#45;8 comum." alt="" coords="5,5,241,31"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1reader.html#abd8564f031395d093a9363787d98b51f" title="Acrescenta um caractere (code point) ao texto em UTF&#45;8." alt="" coords="289,5,471,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="242,15,276,15,276,21,242,21"/>
+</map>

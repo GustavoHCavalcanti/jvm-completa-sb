@@ -1,0 +1,9 @@
+<map id="jvm::instr::store" name="jvm::instr::store">
+<area shape="rect" id="Node000001" title="istore, lstore, fstore, dstore, astore e as formas _0 a _3." alt="" coords="5,31,131,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="189,5,327,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,32,174,26,175,32,131,38"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1instr.html#aa45355ff634eca7029a5d90c809eff85" title="Tira um valor da pilha e grava na variável local." alt="" coords="179,55,337,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="131,49,165,53,165,58,130,54"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="385,55,513,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="338,65,372,65,372,70,338,70"/>
+</map>

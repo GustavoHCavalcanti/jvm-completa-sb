@@ -1,0 +1,9 @@
+<map id="jvm::reader::decodeModifiedUtf8" name="jvm::reader::decodeModifiedUtf8">
+<area shape="rect" id="Node000001" title="Converte o Modified UTF&#45;8 do .class para UTF&#45;8 comum." alt="" coords="721,5,957,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#a977a347a958629e26e06de7ec0a45d65" title="Lê o pool de constantes. A posição 0 não é usada." alt="" coords="437,5,673,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="707,21,674,21,674,15,707,15"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1ClassFile.html#af03868104f2f235ab16fd1549484fa23" title="Lê o ClassFile na ordem da especificação (JVMS 4.1)." alt="" coords="232,5,389,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="424,21,390,21,390,15,424,15"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ClassFile.html#add7fd331d24834edcd691ce51033c7d3" title="Lê o arquivo .class inteiro para a memória e monta as estruturas." alt="" coords="5,5,184,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="218,21,184,21,184,15,218,15"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="jvm::ClassFile::printVerificationType" name="jvm::ClassFile::printVerificationType">
+<area shape="rect" id="Node000001" title="Exibe um verification_type_info do StackMapTable." alt="" coords="5,80,260,105"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#ac937b8d69902677551716b26d6670c37" title="Descreve uma entrada do pool seguindo as referências até o texto." alt="" coords="308,29,519,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,77,328,55,329,60,204,83"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ByteReader.html#a13b21db320e74e9819125b94f2679feb" title=" " alt="" coords="567,105,721,131"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="261,96,553,111,553,116,260,102"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1ByteReader.html#a3d5d20e1303cc630409595109dbf8c67" title=" " alt="" coords="336,131,491,156"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="204,103,329,126,328,131,203,108"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="376,31,368,21,372,11,388,5,413,3,446,7,458,16,455,20,444,11,413,8,389,10,376,15,373,20,380,27"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#ae2042a385ad3312bf58df65de217eb97" title="Põe um texto entre aspas, escapando caracteres de controle, para exibir Utf8 e String." alt="" coords="594,29,694,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="519,39,580,39,580,45,519,45"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1ByteReader.html#ace5fbcb45f4fb6743241059ed1dd5d6e" title=" " alt="" coords="769,105,940,131"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="722,115,756,115,756,121,722,121"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1ByteReader.html#adfba8dee778b52d61c92b876e78570ff" title=" " alt="" coords="988,105,1193,131"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="940,115,974,115,974,121,940,121"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="491,132,552,125,553,131,492,137"/>
+</map>

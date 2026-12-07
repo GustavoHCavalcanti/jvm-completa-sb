@@ -1,0 +1,295 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM - Software Básico: Referência da Estrutura jvm::Object</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM - Software Básico
+   </div>
+   <div id="projectbrief">Leitor-exibidor e interpretador de bytecode Java em C++11</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespacejvm.html">jvm</a></li><li class="navelem"><a class="el" href="structjvm_1_1Object.html">Object</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Tipos Públicos</a> &#124;
+<a href="#pub-attribs">Atributos Públicos</a> &#124;
+<a href="structjvm_1_1Object-members.html">Lista de todos os Membros</a>  </div>
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::Object</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::Object:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="structjvm_1_1Object__coll__graph.svg" width="222" height="124"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Tipos Públicos</h2></td></tr>
+<tr class="memitem:a0f960fe37720bbb389229d0dc580ae16" id="r_a0f960fe37720bbb389229d0dc580ae16"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16">Kind</a> { <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16aaadc1266cf2eb22e3197b1184d251b95">INSTANCE</a>
+, <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16a101b85118ef296f8694820fddd013d5f">ARRAY</a>
+, <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16aed65dbdd1942c3a3b1268b55f30dc99a">STRING</a>
+, <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16a199c04c8c9552b70f5ca07acb1b9d1c2">BUILDER</a>
+ }</td></tr>
+<tr class="separator:a0f960fe37720bbb389229d0dc580ae16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:a11c3a9063e807f777c44bf7b08b004c7" id="r_a11c3a9063e807f777c44bf7b08b004c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16">Kind</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a11c3a9063e807f777c44bf7b08b004c7">kind</a> = <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16aaadc1266cf2eb22e3197b1184d251b95">INSTANCE</a></td></tr>
+<tr class="separator:a11c3a9063e807f777c44bf7b08b004c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a86b8220b1ba6224c47d6a93cfaf1c6" id="r_a8a86b8220b1ba6224c47d6a93cfaf1c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structjvm_1_1RuntimeClass.html">RuntimeClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a8a86b8220b1ba6224c47d6a93cfaf1c6">cls</a> = nullptr</td></tr>
+<tr class="separator:a8a86b8220b1ba6224c47d6a93cfaf1c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a396e276a319b1138ab17aa9854442d03" id="r_a396e276a319b1138ab17aa9854442d03"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a396e276a319b1138ab17aa9854442d03">fields</a></td></tr>
+<tr class="memdesc:a396e276a319b1138ab17aa9854442d03"><td class="mdescLeft">&#160;</td><td class="mdescRight">INSTANCE: campos herdados primeiro.  <br /></td></tr>
+<tr class="separator:a396e276a319b1138ab17aa9854442d03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a795925848f606a5071392d91ac19dc3f" id="r_a795925848f606a5071392d91ac19dc3f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a795925848f606a5071392d91ac19dc3f">type</a></td></tr>
+<tr class="memdesc:a795925848f606a5071392d91ac19dc3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">ARRAY: descritor ("[I"); Class: nome da classe.  <br /></td></tr>
+<tr class="separator:a795925848f606a5071392d91ac19dc3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2d2a0cb40b3b420cfccb1ce85d011b5" id="r_ab2d2a0cb40b3b420cfccb1ce85d011b5"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#ab2d2a0cb40b3b420cfccb1ce85d011b5">length</a> = 0</td></tr>
+<tr class="memdesc:ab2d2a0cb40b3b420cfccb1ce85d011b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">ARRAY.  <br /></td></tr>
+<tr class="separator:ab2d2a0cb40b3b420cfccb1ce85d011b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4e5946772ef87ca6ec3eeecda06b89e" id="r_ac4e5946772ef87ca6ec3eeecda06b89e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#ac4e5946772ef87ca6ec3eeecda06b89e">data</a></td></tr>
+<tr class="memdesc:ac4e5946772ef87ca6ec3eeecda06b89e"><td class="mdescLeft">&#160;</td><td class="mdescRight">ARRAY: length * tamanho do elemento.  <br /></td></tr>
+<tr class="separator:ac4e5946772ef87ca6ec3eeecda06b89e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d0e6b0bce9c468f8eb24ef2b7a8642c" id="r_a3d0e6b0bce9c468f8eb24ef2b7a8642c"><td class="memItemLeft" align="right" valign="top">std::u16string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html#a3d0e6b0bce9c468f8eb24ef2b7a8642c">text</a></td></tr>
+<tr class="memdesc:a3d0e6b0bce9c468f8eb24ef2b7a8642c"><td class="mdescLeft">&#160;</td><td class="mdescRight">STRING e StringBuilder.  <br /></td></tr>
+<tr class="separator:a3d0e6b0bce9c468f8eb24ef2b7a8642c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock">
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00080">80</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+</div><h2 class="groupheader">Documentação das enumerações</h2>
+<a id="a0f960fe37720bbb389229d0dc580ae16" name="a0f960fe37720bbb389229d0dc580ae16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f960fe37720bbb389229d0dc580ae16">&#9670;&#160;</a></span>Kind</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16">jvm::Object::Kind</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumeradores</th></tr><tr><td class="fieldname"><a id="a0f960fe37720bbb389229d0dc580ae16aaadc1266cf2eb22e3197b1184d251b95" name="a0f960fe37720bbb389229d0dc580ae16aaadc1266cf2eb22e3197b1184d251b95"></a>INSTANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0f960fe37720bbb389229d0dc580ae16a101b85118ef296f8694820fddd013d5f" name="a0f960fe37720bbb389229d0dc580ae16a101b85118ef296f8694820fddd013d5f"></a>ARRAY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0f960fe37720bbb389229d0dc580ae16aed65dbdd1942c3a3b1268b55f30dc99a" name="a0f960fe37720bbb389229d0dc580ae16aed65dbdd1942c3a3b1268b55f30dc99a"></a>STRING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0f960fe37720bbb389229d0dc580ae16a199c04c8c9552b70f5ca07acb1b9d1c2" name="a0f960fe37720bbb389229d0dc580ae16a199c04c8c9552b70f5ca07acb1b9d1c2"></a>BUILDER&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00081">81</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Atributos</h2>
+<a id="a8a86b8220b1ba6224c47d6a93cfaf1c6" name="a8a86b8220b1ba6224c47d6a93cfaf1c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a86b8220b1ba6224c47d6a93cfaf1c6">&#9670;&#160;</a></span>cls</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjvm_1_1RuntimeClass.html">RuntimeClass</a>* jvm::Object::cls = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00083">83</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00590">jvm::instr::invokeOp()</a>, <a class="el" href="vm_8cpp_source.html#l00462">jvm::Vm::isInstance()</a>, <a class="el" href="vm_8cpp_source.html#l00573">jvm::Vm::newArray()</a>, <a class="el" href="vm_8cpp_source.html#l00509">jvm::Vm::newInstance()</a>, <a class="el" href="vm_8cpp_source.html#l00523">jvm::Vm::newString()</a>, <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>, <a class="el" href="vm_8cpp_source.html#l00730">jvm::Vm::stringOf()</a> e <a class="el" href="instructions_8cpp_source.html#l00737">jvm::instr::typeCheck()</a>.</p>
+
+</div>
+</div>
+<a id="ac4e5946772ef87ca6ec3eeecda06b89e" name="ac4e5946772ef87ca6ec3eeecda06b89e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4e5946772ef87ca6ec3eeecda06b89e">&#9670;&#160;</a></span>data</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint8_t&gt; jvm::Object::data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ARRAY: length * tamanho do elemento. </p>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00087">87</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00176">jvm::instr::element()</a>, <a class="el" href="vm_8cpp_source.html#l00753">jvm::Vm::formatValue()</a>, <a class="el" href="vm_8cpp_source.html#l00573">jvm::Vm::newArray()</a> e <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+
+</div>
+</div>
+<a id="a396e276a319b1138ab17aa9854442d03" name="a396e276a319b1138ab17aa9854442d03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a396e276a319b1138ab17aa9854442d03">&#9670;&#160;</a></span>fields</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a>&gt; jvm::Object::fields</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>INSTANCE: campos herdados primeiro. </p>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00084">84</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00545">jvm::instr::getfield()</a>, <a class="el" href="vm_8cpp_source.html#l00509">jvm::Vm::newInstance()</a>, <a class="el" href="instructions_8cpp_source.html#l00559">jvm::instr::putfield()</a> e <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+
+</div>
+</div>
+<a id="a11c3a9063e807f777c44bf7b08b004c7" name="a11c3a9063e807f777c44bf7b08b004c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11c3a9063e807f777c44bf7b08b004c7">&#9670;&#160;</a></span>kind</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16">Kind</a> jvm::Object::kind = <a class="el" href="structjvm_1_1Object.html#a0f960fe37720bbb389229d0dc580ae16aaadc1266cf2eb22e3197b1184d251b95">INSTANCE</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00082">82</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00590">jvm::instr::invokeOp()</a>, <a class="el" href="vm_8cpp_source.html#l00462">jvm::Vm::isInstance()</a>, <a class="el" href="vm_8cpp_source.html#l00573">jvm::Vm::newArray()</a>, <a class="el" href="vm_8cpp_source.html#l00509">jvm::Vm::newInstance()</a>, <a class="el" href="vm_8cpp_source.html#l00523">jvm::Vm::newString()</a>, <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>, <a class="el" href="vm_8cpp_source.html#l00730">jvm::Vm::stringOf()</a> e <a class="el" href="instructions_8cpp_source.html#l00737">jvm::instr::typeCheck()</a>.</p>
+
+</div>
+</div>
+<a id="ab2d2a0cb40b3b420cfccb1ce85d011b5" name="ab2d2a0cb40b3b420cfccb1ce85d011b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2d2a0cb40b3b420cfccb1ce85d011b5">&#9670;&#160;</a></span>length</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t jvm::Object::length = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ARRAY. </p>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00086">86</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00714">jvm::instr::arraylength()</a>, <a class="el" href="instructions_8cpp_source.html#l00576">jvm::instr::cloneArray()</a>, <a class="el" href="instructions_8cpp_source.html#l00176">jvm::instr::element()</a>, <a class="el" href="vm_8cpp_source.html#l00753">jvm::Vm::formatValue()</a>, <a class="el" href="vm_8cpp_source.html#l00573">jvm::Vm::newArray()</a> e <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+
+</div>
+</div>
+<a id="a3d0e6b0bce9c468f8eb24ef2b7a8642c" name="a3d0e6b0bce9c468f8eb24ef2b7a8642c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d0e6b0bce9c468f8eb24ef2b7a8642c">&#9670;&#160;</a></span>text</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::u16string jvm::Object::text</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>STRING e StringBuilder. </p>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00088">88</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="vm_8cpp_source.html#l00523">jvm::Vm::newString()</a>, <a class="el" href="vm_8cpp_source.html#l00730">jvm::Vm::stringOf()</a> e <a class="el" href="vm_8cpp_source.html#l00594">jvm::Vm::textOf()</a>.</p>
+
+</div>
+</div>
+<a id="a795925848f606a5071392d91ac19dc3f" name="a795925848f606a5071392d91ac19dc3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a795925848f606a5071392d91ac19dc3f">&#9670;&#160;</a></span>type</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::Object::type</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ARRAY: descritor ("[I"); Class: nome da classe. </p>
+
+<p class="definition">Definição na linha <a class="el" href="runtime_8hpp_source.html#l00085">85</a> do arquivo <a class="el" href="runtime_8hpp_source.html">runtime.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instructions_8cpp_source.html#l00576">jvm::instr::cloneArray()</a>, <a class="el" href="instructions_8cpp_source.html#l00176">jvm::instr::element()</a>, <a class="el" href="vm_8cpp_source.html#l00462">jvm::Vm::isInstance()</a>, <a class="el" href="vm_8cpp_source.html#l00573">jvm::Vm::newArray()</a>, <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a> e <a class="el" href="instructions_8cpp_source.html#l00737">jvm::instr::typeCheck()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir do seguinte arquivo:<ul>
+<li>include/<a class="el" href="runtime_8hpp_source.html">runtime.hpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

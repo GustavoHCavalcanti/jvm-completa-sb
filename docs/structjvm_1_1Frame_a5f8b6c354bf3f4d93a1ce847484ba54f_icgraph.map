@@ -1,0 +1,18 @@
+<map id="jvm::Frame::popLong" name="jvm::Frame::popLong">
+<area shape="rect" id="Node000001" title=" " alt="" coords="567,80,725,105"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a90164fbc985951bbbf27f0e2ff280470" title="iastore, lastore, fastore, dastore, aastore, bastore, castore, sastore." alt="" coords="359,5,519,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="602,77,518,45,483,33,485,28,520,39,603,72"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#af2662cb365d7d9e01002d37d3dcc9c05" title="lcmp, fcmpl, fcmpg, dcmpl, dcmpg: empilha &#45;1, 0 ou 1." alt="" coords="364,55,513,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="552,84,513,79,514,74,553,79"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#a321c68f3b25590e6d286ec1a93df646f" title="Conversões i2l, i2f, i2d, l2i, l2f, l2d, f2i, f2l, f2d, d2i, d2l, d2f, i2b, i2c, i2s." alt="" coords="368,104,509,129"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="553,106,510,111,510,106,552,101"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1instr.html#a1483d09c3efd01c022f938025c0a0e48" title="Aritmética e lógica de long: ladd, lsub, lmul, ldiv, lrem, lneg, lshl, lshr, lushr,..." alt="" coords="362,153,515,179"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="601,113,520,143,482,156,480,151,518,138,599,108"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,80,311,105"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="381,37,360,44,266,82,264,78,358,40,379,32"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,80,112,105"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="146,95,112,95,112,90,146,90"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="351,81,311,86,311,81,350,76"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="354,109,311,104,311,99,354,104"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="382,152,358,143,267,108,269,103,360,138,384,147"/>
+</map>

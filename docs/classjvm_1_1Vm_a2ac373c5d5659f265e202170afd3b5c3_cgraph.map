@@ -1,0 +1,5 @@
+<map id="jvm::Vm::newInstance" name="jvm::Vm::newInstance">
+<area shape="rect" id="Node000001" title="Cria um objeto de uma classe com todos os campos zerados (instrução new)." alt="" coords="5,5,172,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a66660225c6f7db2f4e4c074116d7e9d1" title="Coloca um objeto no fim do heap." alt="" coords="220,5,336,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,15,206,15,206,21,172,21"/>
+</map>

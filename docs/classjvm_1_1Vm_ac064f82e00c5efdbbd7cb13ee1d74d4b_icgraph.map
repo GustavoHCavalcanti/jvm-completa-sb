@@ -1,0 +1,7 @@
+<map id="jvm::Vm::runMain" name="jvm::Vm::runMain">
+<area shape="rect" id="Node000001" title="Roda o programa: carrega a classe principal, cria o String[] args e executa main." alt="" coords="301,5,440,31"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a4a5c602af1eba5615e61c15c14a9a0d2" title="Ponto de entrada do modo interpretador, chamado pelo main." alt="" coords="108,5,253,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,21,254,21,254,15,288,15"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="jvm::ClassFile::printPool" name="jvm::ClassFile::printPool">
+<area shape="rect" id="Node000001" title="Exibe o pool de constantes: índice, tag, índices referenciados e o valor resolvido." alt="" coords="5,105,184,131"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#ac937b8d69902677551716b26d6670c37" title="Descreve uma entrada do pool seguindo as referências até o texto." alt="" coords="232,29,443,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,103,231,71,280,56,282,61,233,77,136,108"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#ae2042a385ad3312bf58df65de217eb97" title="Põe um texto entre aspas, escapando caracteres de controle, para exibir Utf8 e String." alt="" coords="491,55,591,80"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="184,105,477,72,477,77,184,111"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1viewer.html#ac1335b05e337230b84fb93426b055351" title="Escreve um número em hexadecimal, como 0x002A." alt="" coords="272,131,403,156"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="184,125,258,132,258,138,184,130"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1viewer.html#aeb8be734f4269d24271d00e26dfde4e5" title="Nome da tag de uma entrada do pool." alt="" coords="254,180,421,205"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="129,128,233,165,267,174,265,179,231,170,127,133"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="304,31,297,21,301,11,314,5,337,3,366,6,377,16,373,20,363,11,337,8,316,10,304,15,302,20,308,28"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="440,52,477,57,477,62,439,57"/>
+</map>

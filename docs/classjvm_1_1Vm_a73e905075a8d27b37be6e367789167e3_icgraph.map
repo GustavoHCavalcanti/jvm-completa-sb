@@ -1,0 +1,12 @@
+<map id="jvm::Vm::fieldOffset" name="jvm::Vm::fieldOffset">
+<area shape="rect" id="Node000001" title="Acha a posição de um campo de instância dentro do objeto." alt="" coords="548,31,700,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#ac8953a221938c1837d2b78e68b31078f" title="getfield: desempilha o objeto e empilha o campo." alt="" coords="359,5,500,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="534,34,500,30,501,25,535,29"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#af5ebb60d007ec16ebb2105c158ff4e54" title="putfield: desempilha valor e objeto e grava o campo." alt="" coords="359,55,500,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="535,57,501,61,500,56,534,52"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,31,311,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="345,32,311,36,311,31,344,26"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,31,112,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="146,46,112,46,112,41,146,41"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="345,60,311,55,311,50,345,54"/>
+</map>

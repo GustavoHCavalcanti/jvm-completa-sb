@@ -1,0 +1,27 @@
+<map id="jvm::Vm::initClass" name="jvm::Vm::initClass">
+<area shape="rect" id="Node000001" title="Inicializa a classe uma vez: inicializa a superclasse e roda o bloco static (&lt;clinit&gt;)." alt="" coords="769,129,911,155"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="875,119,865,111,840,108,819,110,808,115,806,120,812,128,807,131,801,121,804,111,818,105,840,103,867,106,878,115"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a06b90640707721fb9ddfb46ff3a680c8" title="invokevirtual, invokespecial, invokestatic, invokeinterface." alt="" coords="359,5,512,31"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="799,126,720,94,602,59,497,33,498,28,603,54,722,89,801,121"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a6b2d2db36a86845806b01e1e942fe92a" title="new: carrega e inicializa a classe e empilha um objeto novo com campos zerados." alt="" coords="560,155,721,180"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="756,155,722,160,721,154,756,150"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1Vm.html#ac064f82e00c5efdbbd7cb13ee1d74d4b" title="Roda o programa: carrega a classe principal, cria o String[] args e executa main." alt="" coords="571,204,710,229"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="800,163,722,195,688,206,686,201,720,190,798,158"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1Vm.html#aa734c9815dd31a17e92da30d999a7ea9" title="Acha o armazenamento de um campo static, inicializando a classe que o declara." alt="" coords="565,104,717,129"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="756,134,716,129,717,124,756,129"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,80,311,105"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="380,37,360,44,266,82,264,77,358,40,378,32"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,80,112,105"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="146,95,112,95,112,90,146,90"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="546,168,454,160,358,143,306,127,262,108,264,103,308,122,359,138,455,155,546,162"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a4a5c602af1eba5615e61c15c14a9a0d2" title="Ponto de entrada do modo interpretador, chamado pelo main." alt="" coords="363,205,508,231"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="558,220,508,220,508,215,558,215"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="208,205,263,231"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="349,221,263,221,263,215,349,215"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1instr.html#af731c8622c782f9328843742d3345501" title="getstatic: empilha um campo static." alt="" coords="361,55,510,80"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="573,103,488,83,490,77,575,98"/>
+<area shape="rect" id="Node000011" href="$namespacejvm_1_1instr.html#a8caf40d799496667d12c8fb1b7b2d82e" title="putstatic: grava um campo static." alt="" coords="361,104,510,129"/>
+<area shape="poly" id="edge13_Node000009_Node000011" title=" " alt="" coords="551,119,510,119,510,114,551,114"/>
+<area shape="poly" id="edge12_Node000010_Node000003" title=" " alt="" coords="347,81,311,86,311,80,347,76"/>
+<area shape="poly" id="edge14_Node000011_Node000003" title=" " alt="" coords="347,109,311,104,311,99,347,103"/>
+</map>

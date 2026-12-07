@@ -1,0 +1,43 @@
+<map id="jvm::Vm::unwind" name="jvm::Vm::unwind">
+<area shape="rect" id="Node000001" title="Trata uma exceção Java." alt="" coords="1333,280,1465,305"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a7a12d9db3da452ace88f448e05829330" title="Laço principal do interpretador." alt="" coords="1179,280,1285,305"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1320,295,1286,295,1286,290,1320,290"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a840b67dd95403247475c84f9772c688c" title="Executa um método Java a partir do C++ e espera ele terminar." alt="" coords="995,255,1131,280"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1165,285,1130,280,1131,275,1165,280"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1Vm.html#ac064f82e00c5efdbbd7cb13ee1d74d4b" title="Roda o programa: carrega a classe principal, cria o String[] args e executa main." alt="" coords="605,305,744,331"/>
+<area shape="poly" id="edge24_Node000002_Node000009" title=" " alt="" coords="1165,298,744,318,744,312,1165,293"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#ac424aef6d7dfb329aef72a96b351bfd7" title="Inicializa a classe uma vez: inicializa a superclasse e roda o bloco static (&lt;clinit&gt;)." alt="" coords="805,155,947,180"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1024,250,900,182,902,178,1027,246"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1Vm.html#a3470c5c5955697604db0e73dafd16f2d" title="Converte qualquer referência em texto, como String.valueOf(Object)." alt="" coords="807,255,945,280"/>
+<area shape="poly" id="edge18_Node000003_Node000015" title=" " alt="" coords="981,270,945,270,945,265,981,265"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="909,144,900,136,876,133,856,135,846,140,844,146,849,153,845,156,839,146,842,136,855,130,876,128,902,132,912,140"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a06b90640707721fb9ddfb46ff3a680c8" title="invokevirtual, invokespecial, invokestatic, invokeinterface." alt="" coords="375,104,528,129"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="805,154,757,146,636,132,528,124,528,118,637,127,758,141,806,149"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1instr.html#a6b2d2db36a86845806b01e1e942fe92a" title="new: carrega e inicializa a classe e empilha um objeto novo com campos zerados." alt="" coords="594,155,755,180"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="792,170,756,170,756,165,792,165"/>
+<area shape="poly" id="edge10_Node000004_Node000009" title=" " alt="" coords="849,190,695,307,691,303,845,186"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1Vm.html#aa734c9815dd31a17e92da30d999a7ea9" title="Acha o armazenamento de um campo static, inicializando a classe que o declara." alt="" coords="599,53,751,79"/>
+<area shape="poly" id="edge13_Node000004_Node000012" title=" " alt="" coords="842,149,756,100,711,81,713,76,759,96,845,145"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,104,311,129"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="360,119,311,119,311,114,360,114"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,143,112,168"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="164,135,113,146,112,141,163,130"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="580,166,473,158,358,145,290,132,291,127,359,139,474,152,580,160"/>
+<area shape="rect" id="Node000010" href="$namespacejvm.html#a4a5c602af1eba5615e61c15c14a9a0d2" title="Ponto de entrada do modo interpretador, chamado pelo main." alt="" coords="379,305,524,331"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="592,321,524,321,524,315,592,315"/>
+<area shape="rect" id="Node000011" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Lê a linha de comando e escolhe o modo: –viewer (Entrega 1) ou –interpreter." alt="" coords="208,305,263,331"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="365,321,263,321,263,315,365,315"/>
+<area shape="rect" id="Node000013" href="$namespacejvm_1_1instr.html#af731c8622c782f9328843742d3345501" title="getstatic: empilha um campo static." alt="" coords="377,55,526,80"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="585,69,526,70,526,64,585,64"/>
+<area shape="rect" id="Node000014" href="$namespacejvm_1_1instr.html#a8caf40d799496667d12c8fb1b7b2d82e" title="putstatic: grava um campo static." alt="" coords="377,5,526,31"/>
+<area shape="poly" id="edge16_Node000012_Node000014" title=" " alt="" coords="601,53,511,33,512,28,602,48"/>
+<area shape="poly" id="edge15_Node000013_Node000006" title=" " alt="" coords="383,86,292,107,291,101,381,80"/>
+<area shape="poly" id="edge17_Node000014_Node000006" title=" " alt="" coords="382,37,360,46,302,76,256,106,253,102,299,72,358,41,381,32"/>
+<area shape="poly" id="edge23_Node000015_Node000009" title=" " alt="" coords="812,286,726,308,725,303,811,281"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1Vm.html#a0b624901370d462bde27eee59fd4969e" title="Converte um valor da pilha em texto, como o Java faz no println e na concatenação." alt="" coords="592,204,757,229"/>
+<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="811,254,725,232,726,227,812,249"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1Vm.html#aaa0450f539fee3ae5047cdd0517f9ebd" title="Registra as funções da biblioteca Java simuladas em C++." alt="" coords="359,205,544,231"/>
+<area shape="poly" id="edge22_Node000015_Node000017" title=" " alt="" coords="793,264,592,245,519,233,520,228,592,239,794,259"/>
+<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="578,220,544,220,544,215,578,215"/>
+<area shape="poly" id="edge21_Node000017_Node000007" title=" " alt="" coords="357,206,112,166,112,161,358,201"/>
+</map>

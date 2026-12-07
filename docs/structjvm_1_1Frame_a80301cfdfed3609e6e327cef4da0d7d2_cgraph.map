@@ -1,0 +1,7 @@
+<map id="jvm::Frame::pushInt" name="jvm::Frame::pushInt">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,157,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a4395d46800871d78bde82e8c58773403" title=" " alt="" coords="221,5,324,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,31,207,24,208,29,158,36"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="205,55,340,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,50,192,55,191,60,157,56"/>
+</map>

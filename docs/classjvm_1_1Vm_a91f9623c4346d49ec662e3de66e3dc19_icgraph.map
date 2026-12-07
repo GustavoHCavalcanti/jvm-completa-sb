@@ -1,0 +1,7 @@
+<map id="jvm::Vm::defineBuiltin" name="jvm::Vm::defineBuiltin">
+<area shape="rect" id="Node000001" title="Cria a ficha de uma classe da biblioteca Java que é simulada em C++." alt="" coords="383,5,549,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a382c924c92c0ce17e403f5254ccb417c" title="Registra as classes simuladas: Object, String, StringBuilder, PrintStream, Math, wrappers e a árvore ..." alt="" coords="160,5,335,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="369,21,335,21,335,15,369,15"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,5,112,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,21,112,21,112,15,146,15"/>
+</map>

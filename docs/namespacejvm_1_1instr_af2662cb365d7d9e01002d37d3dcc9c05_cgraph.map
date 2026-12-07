@@ -1,0 +1,27 @@
+<map id="jvm::instr::compare" name="jvm::instr::compare">
+<area shape="rect" id="Node000001" title="lcmp, fcmpl, fcmpg, dcmpl, dcmpg: empilha &#45;1, 0 ou 1." alt="" coords="5,104,155,129"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="221,5,359,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,102,143,71,202,40,220,32,222,37,204,44,146,76,100,106"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5" title=" " alt="" coords="203,55,377,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="134,101,221,81,223,86,135,107"/>
+<area shape="rect" id="Node000006" href="$structjvm_1_1Frame.html#a059a590a8494db14f072039337de7c4f" title=" " alt="" coords="209,104,371,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="155,114,196,114,196,119,155,119"/>
+<area shape="rect" id="Node000008" href="$structjvm_1_1Frame.html#a5f8b6c354bf3f4d93a1ce847484ba54f" title=" " alt="" coords="211,153,369,179"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="135,127,223,148,221,153,134,132"/>
+<area shape="rect" id="Node000010" href="$structjvm_1_1Frame.html#a80301cfdfed3609e6e327cef4da0d7d2" title=" " alt="" coords="214,203,366,228"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="100,127,146,157,204,188,225,196,223,201,202,192,143,162,98,132"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a6a649861b7aeefb7bb0aa7b3b71e6900" title=" " alt="" coords="435,5,551,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="342,52,426,31,427,37,343,57"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="429,55,557,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="378,65,415,65,415,70,378,70"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="342,101,426,81,427,86,343,107"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a953be37b559b8da4dd9e37feff512d5d" title=" " alt="" coords="441,104,544,129"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="371,114,428,114,428,119,371,119"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="348,151,376,138,390,127,399,115,409,102,424,89,434,83,437,88,427,94,413,106,404,118,394,130,379,143,351,156"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#ad2dd81f27eb2799dcb184e2ed85c5de9" title=" " alt="" coords="442,153,543,179"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="370,163,428,163,428,169,370,169"/>
+<area shape="rect" id="Node000011" href="$namespacejvm.html#a4395d46800871d78bde82e8c58773403" title=" " alt="" coords="441,203,544,228"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="366,213,427,213,427,218,366,218"/>
+<area shape="rect" id="Node000012" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="425,252,560,277"/>
+<area shape="poly" id="edge13_Node000010_Node000012" title=" " alt="" coords="343,225,427,246,426,251,342,231"/>
+</map>

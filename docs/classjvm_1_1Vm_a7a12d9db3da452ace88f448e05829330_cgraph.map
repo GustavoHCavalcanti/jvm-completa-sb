@@ -1,0 +1,12 @@
+<map id="jvm::Vm::run" name="jvm::Vm::run">
+<area shape="rect" id="Node000001" title="Laço principal do interpretador." alt="" coords="5,79,112,104"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#ac3aa6af0c7367cadb4a864e4fa72b38c" title="Trata uma exceção Java." alt="" coords="160,79,292,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,89,146,89,146,94,112,94"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9756dd313a2ea53fede4c851048f2bfc" title=" " alt="" coords="340,5,511,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,76,339,40,361,32,363,37,341,44,255,81"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#aa4faf67415e4ce46696af947d62c6f72" title="Diz se a classe é igual, subclasse ou implementa o tipo alvo." alt="" coords="349,79,502,104"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="292,89,335,89,335,94,292,94"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="358,128,493,153"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="279,101,361,122,359,127,277,107"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="393,80,386,70,389,60,403,54,425,52,452,56,464,64,460,69,450,60,425,57,404,59,393,64,391,70,397,77"/>
+</map>

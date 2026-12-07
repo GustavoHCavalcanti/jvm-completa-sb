@@ -1,0 +1,49 @@
+<map id="jvm::ClassFile::ClassFile" name="jvm::ClassFile::ClassFile">
+<area shape="rect" id="Node000001" title="Lê o arquivo .class inteiro para a memória e monta as estruturas." alt="" coords="5,208,184,233"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#af03868104f2f235ab16fd1549484fa23" title="Lê o ClassFile na ordem da especificação (JVMS 4.1)." alt="" coords="232,208,389,233"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,218,218,218,218,223,184,223"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1ClassFile.html#adef5fb4435e348d63d6f24e314b6ceed" title="Confere se cada entrada do pool aponta para entradas do tipo certo." alt="" coords="437,5,683,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="315,206,332,174,358,131,393,86,436,48,465,33,468,38,439,52,397,90,362,134,336,177,320,209"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ClassFile.html#aeb8672721c2efb1d82605560619049e4" title="Lê uma lista de atributos guardando o conteúdo cru; o exibidor e a JVM interpretam depois." alt="" coords="741,208,956,233"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="390,218,728,218,728,223,390,223"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1ByteReader.html#adfba8dee778b52d61c92b876e78570ff" title=" " alt="" coords="1868,208,2073,233"/>
+<area shape="poly" id="edge28_Node000002_Node000007" title=" " alt="" coords="328,206,375,174,436,144,548,103,637,80,729,69,847,66,1525,66,1587,70,1648,81,1708,97,1766,117,1866,161,1938,199,1936,204,1864,166,1764,122,1707,102,1647,86,1586,75,1525,71,847,71,730,74,638,85,549,108,438,148,378,179,331,210"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1ByteReader.html#a3d5d20e1303cc630409595109dbf8c67" title=" " alt="" coords="1244,360,1399,385"/>
+<area shape="poly" id="edge29_Node000002_Node000008" title=" " alt="" coords="318,233,331,274,356,331,391,393,414,422,439,447,476,475,510,496,542,511,573,522,643,534,731,547,864,575,920,588,971,596,1022,598,1074,593,1131,576,1195,548,1216,534,1236,517,1268,476,1293,434,1309,397,1313,400,1297,436,1273,479,1240,520,1220,538,1197,552,1133,581,1075,598,1022,604,971,601,919,593,863,580,730,553,642,540,572,527,540,516,507,501,473,480,436,451,410,425,387,396,351,334,326,276,313,234"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1ByteReader.html#a53b1b5f790945c08601681a944707300" title=" " alt="" coords="1028,360,1183,385"/>
+<area shape="poly" id="edge30_Node000002_Node000010" title=" " alt="" coords="379,231,1025,355,1024,360,378,236"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1ClassFile.html#a977a347a958629e26e06de7ec0a45d65" title="Lê o pool de constantes. A posição 0 não é usada." alt="" coords="442,411,678,436"/>
+<area shape="poly" id="edge15_Node000002_Node000013" title=" " alt="" coords="329,231,534,400,531,404,326,235"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1ClassFile.html#a854e6a872447a96550e7413c17ac4293" title="Lê a lista de campos ou de métodos." alt="" coords="455,157,665,183"/>
+<area shape="poly" id="edge24_Node000002_Node000017" title=" " alt="" coords="374,205,483,183,484,188,375,210"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1ByteReader.html#abac79b1a22f8cb26657dc045009d15a3" title=" " alt="" coords="1018,309,1193,335"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="915,231,968,250,992,269,1016,288,1048,302,1046,307,1013,292,989,273,965,255,913,236"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="956,218,1320,218,1525,218,1854,218,1854,223,1525,223,1320,223,956,223"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="945,231,1067,255,1133,273,1197,296,1249,321,1293,349,1290,354,1246,326,1195,300,1131,278,1066,260,944,236"/>
+<area shape="poly" id="edge11_Node000004_Node000010" title=" " alt="" coords="933,231,968,251,980,262,987,275,993,299,999,323,1006,334,1016,345,1025,351,1022,356,1013,349,1002,337,994,325,988,301,982,277,976,266,965,255,930,236"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1ClassFile.html#a8d15d3efe0dd0c9420d33bb07a932a45" title="Texto de uma entrada Utf8 do pool." alt="" coords="1032,157,1179,183"/>
+<area shape="poly" id="edge13_Node000004_Node000011" title=" " alt="" coords="914,205,1026,183,1027,188,915,210"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1ByteReader.html#ace5fbcb45f4fb6743241059ed1dd5d6e" title=" " alt="" coords="1649,309,1820,335"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1193,319,1636,319,1636,325,1193,325"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1764,307,1927,236,1929,241,1767,312"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1ByteReader.html#a13b21db320e74e9819125b94f2679feb" title=" " alt="" coords="1447,360,1601,385"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="1399,370,1432,370,1432,375,1399,375"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="1577,357,1668,335,1669,340,1578,362"/>
+<area shape="poly" id="edge12_Node000010_Node000008" title=" " alt="" coords="1183,370,1230,370,1230,375,1183,375"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1ClassFile.html#a4f35e6d316d84f97a3e62d4595d9d83b" title="Acessa uma entrada do pool conferindo índice e tag." alt="" coords="1244,157,1399,183"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="1179,167,1230,167,1230,173,1179,173"/>
+<area shape="poly" id="edge16_Node000013_Node000005" title=" " alt="" coords="582,408,647,376,688,359,730,346,801,332,873,323,1004,317,1005,323,873,329,802,337,731,351,690,364,649,381,585,413"/>
+<area shape="poly" id="edge20_Node000013_Node000008" title=" " alt="" coords="678,423,816,424,967,419,1081,411,1196,395,1250,386,1251,391,1196,401,1082,416,967,425,816,429,678,429"/>
+<area shape="poly" id="edge19_Node000013_Node000009" title=" " alt="" coords="575,434,600,461,637,493,682,524,732,548,799,568,858,582,912,589,962,591,1012,587,1066,578,1195,547,1240,534,1285,516,1370,473,1441,429,1494,392,1497,396,1444,433,1372,478,1287,521,1242,539,1197,553,1067,583,1013,592,962,596,911,595,857,587,798,573,730,552,679,529,634,497,597,464,571,438"/>
+<area shape="poly" id="edge21_Node000013_Node000010" title=" " alt="" coords="678,417,816,409,966,395,1030,385,1031,390,967,401,817,415,678,422"/>
+<area shape="rect" id="Node000014" href="$namespacejvm_1_1reader.html#a186cf8e8ad32ba2d94a2c4d084238393" title="Converte o Modified UTF&#45;8 do .class para UTF&#45;8 comum." alt="" coords="731,512,967,537"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="591,434,655,461,732,490,783,506,782,511,730,495,653,466,589,439"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1ByteReader.html#aaccd7b9c4958e52e4c04adc47ab4e074" title=" " alt="" coords="771,360,926,385"/>
+<area shape="poly" id="edge22_Node000013_Node000016" title=" " alt="" coords="633,408,761,385,762,390,634,413"/>
+<area shape="rect" id="Node000015" href="$namespacejvm_1_1reader.html#abd8564f031395d093a9363787d98b51f" title="Acrescenta um caractere (code point) ao texto em UTF&#45;8." alt="" coords="1015,512,1196,537"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="967,522,1001,522,1001,527,967,527"/>
+<area shape="poly" id="edge23_Node000016_Node000010" title=" " alt="" coords="926,370,1014,370,1014,375,926,375"/>
+<area shape="poly" id="edge25_Node000017_Node000004" title=" " alt="" coords="634,180,762,203,761,208,633,185"/>
+<area shape="poly" id="edge26_Node000017_Node000008" title=" " alt="" coords="593,155,701,121,775,104,857,91,943,85,1032,90,1075,97,1117,108,1158,124,1197,144,1213,157,1229,178,1261,233,1312,346,1307,348,1257,236,1225,181,1209,161,1195,148,1156,129,1116,113,1074,102,1031,95,944,90,857,96,776,109,702,126,595,160"/>
+<area shape="poly" id="edge27_Node000017_Node000011" title=" " alt="" coords="666,167,1018,167,1018,173,666,173"/>
+</map>

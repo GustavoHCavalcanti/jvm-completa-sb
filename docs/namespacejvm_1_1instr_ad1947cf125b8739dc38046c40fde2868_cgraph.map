@@ -1,0 +1,17 @@
+<map id="jvm::instr::floatMath" name="jvm::instr::floatMath">
+<area shape="rect" id="Node000001" title="fadd, fsub, fmul, fdiv, frem, fneg." alt="" coords="5,55,160,80"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="223,5,361,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,52,224,31,225,36,138,57"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#a059a590a8494db14f072039337de7c4f" title=" " alt="" coords="211,55,373,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,65,198,65,198,70,160,70"/>
+<area shape="rect" id="Node000006" href="$structjvm_1_1Frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b" title=" " alt="" coords="208,104,376,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="138,77,225,98,224,103,137,83"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a953be37b559b8da4dd9e37feff512d5d" title=" " alt="" coords="440,5,543,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="343,52,426,31,427,36,345,57"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="427,55,555,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="373,65,414,65,414,70,373,70"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#ac9606027f7dae1812ddf186c0207b7d5" title=" " alt="" coords="432,104,551,129"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="376,114,418,114,418,119,376,119"/>
+<area shape="rect" id="Node000008" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="424,153,559,179"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="345,127,427,147,425,153,343,132"/>
+</map>

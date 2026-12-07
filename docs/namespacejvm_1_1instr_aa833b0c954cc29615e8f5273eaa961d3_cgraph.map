@@ -1,0 +1,9 @@
+<map id="jvm::instr::load" name="jvm::instr::load">
+<area shape="rect" id="Node000001" title="iload, lload, fload, dload, aload e as formas _0 a _3." alt="" coords="5,31,125,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#ae6760490c0f7a93fc5dc3f30ed8cd9d9" title="Copia uma variável local para a pilha de operandos." alt="" coords="173,5,328,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,33,159,28,160,33,126,38"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="181,55,320,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="126,48,168,54,167,59,125,54"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="376,5,511,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,15,362,15,362,21,328,21"/>
+</map>

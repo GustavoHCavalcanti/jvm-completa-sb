@@ -1,0 +1,7 @@
+<map id="jvm::instr::sipush" name="jvm::instr::sipush">
+<area shape="rect" id="Node000001" title="sipush: empilha um short com sinal como int." alt="" coords="359,5,493,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,5,311,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="345,21,311,21,311,15,345,15"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,5,112,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,21,112,21,112,15,146,15"/>
+</map>

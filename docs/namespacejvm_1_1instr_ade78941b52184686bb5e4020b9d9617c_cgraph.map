@@ -1,0 +1,5 @@
+<map id="jvm::instr::stackOp" name="jvm::instr::stackOp">
+<area shape="rect" id="Node000001" title="pop, pop2, dup, dup_x1, dup_x2, dup2, dup2_x1, dup2_x2, swap." alt="" coords="5,5,151,31"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="199,5,337,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,15,185,15,185,21,151,21"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="jvm::ClassFile::parse" name="jvm::ClassFile::parse">
+<area shape="rect" id="Node000001" title="Lê o ClassFile na ordem da especificação (JVMS 4.1)." alt="" coords="232,5,389,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#add7fd331d24834edcd691ce51033c7d3" title="Lê o arquivo .class inteiro para a memória e monta as estruturas." alt="" coords="5,5,184,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,21,184,21,184,15,218,15"/>
+</map>

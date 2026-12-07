@@ -1,0 +1,20 @@
+<map id="jvm::ClassFile::disassemble" name="jvm::ClassFile::disassemble">
+<area shape="rect" id="Node000001" title="Exibe o bytecode: posição, mnemônico e operandos." alt="" coords="5,153,208,179"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#ac937b8d69902677551716b26d6670c37" title="Descreve uma entrada do pool seguindo as referências até o texto." alt="" coords="262,29,473,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,151,177,108,215,84,255,64,276,56,278,61,257,68,218,89,181,112,124,155"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1viewer.html#ac1335b05e337230b84fb93426b055351" title="Escreve um número em hexadecimal, como 0x002A." alt="" coords="302,79,433,104"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="141,151,255,113,288,104,289,110,257,118,143,156"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a659e5f5b72d6b3ec466d5ff174baabee" title="Lê um operando de 2 bytes com sinal (deslocamento de desvio)." alt="" coords="314,128,421,153"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="208,154,300,144,301,150,208,159"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#aff768a42aafda8af8d091da26eda9d07" title="Lê um operando de 2 bytes do bytecode." alt="" coords="527,179,635,204"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="209,169,513,185,513,190,208,174"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1instr.html#ae2b95331298712cc8eb72db547e3b975" title="Lê um operando de 4 bytes com sinal (switch e goto_w)." alt="" coords="314,229,421,255"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="151,176,257,207,310,223,308,228,255,213,150,181"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1viewer.html#a0e77f89b65f59d5000f63381f7ec2bb6" title="Diz se a instrução tem como operando um índice do pool de constantes." alt="" coords="256,279,479,304"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="124,177,180,220,217,244,257,265,277,272,275,277,255,270,215,249,177,225,121,181"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="332,31,325,21,329,11,343,5,367,3,397,6,409,15,406,20,395,11,367,8,345,10,333,15,330,20,337,28"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#ae2042a385ad3312bf58df65de217eb97" title="Põe um texto entre aspas, escapando caracteres de controle, para exibir Utf8 e String." alt="" coords="531,29,631,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="473,39,517,39,517,45,473,45"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="421,151,514,173,512,178,420,156"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="420,227,512,205,514,210,421,232"/>
+</map>

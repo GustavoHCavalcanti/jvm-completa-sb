@@ -1,0 +1,207 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM - Software Básico: Referência do Arquivo include/runtime.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM - Software Básico
+   </div>
+   <div id="projectbrief">Leitor-exibidor e interpretador de bytecode Java em C++11</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Componentes</a> &#124;
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#typedef-members">Definições de Tipos</a> &#124;
+<a href="#func-members">Funções</a> &#124;
+<a href="#var-members">Variáveis</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo runtime.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;<a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>&quot;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;unordered_map&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para runtime.hpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="runtime_8hpp__incl.svg" width="100%" height="437"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="runtime_8hpp__dep__incl.svg" width="551" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="runtime_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1ExceptionHandler.html">jvm::ExceptionHandler</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Method.html">jvm::Method</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1MemberRef.html">jvm::MemberRef</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Referência simbólica já resolvida para texto (Fieldref/Methodref), guardada por índice do pool.  <a href="structjvm_1_1MemberRef.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1RuntimeClass.html">jvm::RuntimeClass</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A ficha da classe na área de métodos.  <a href="structjvm_1_1RuntimeClass.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Object.html">jvm::Object</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Frame.html">jvm::Frame</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1JavaThrow.html">jvm::JavaThrow</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exceção Java em andamento; atravessa o C++ até achar um catch.  <a href="structjvm_1_1JavaThrow.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjvm_1_1Target.html">jvm::Target</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1Vm.html">jvm::Vm</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:namespacejvm" id="r_namespacejvm"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Definições de Tipos</h2></td></tr>
+<tr class="memitem:ae5b235c628b7aca16cd12325ab4ffda7" id="r_ae5b235c628b7aca16cd12325ab4ffda7"><td class="memItemLeft" align="right" valign="top">typedef uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">jvm::Slot</a></td></tr>
+<tr class="separator:ae5b235c628b7aca16cd12325ab4ffda7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac17f994ed496660f49d410263e7d8b5a" id="r_ac17f994ed496660f49d410263e7d8b5a"><td class="memItemLeft" align="right" valign="top">typedef uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ac17f994ed496660f49d410263e7d8b5a">jvm::Ref</a></td></tr>
+<tr class="separator:ac17f994ed496660f49d410263e7d8b5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f849e60a8b130075e494a7c388ad9d7" id="r_a6f849e60a8b130075e494a7c388ad9d7"><td class="memItemLeft" align="right" valign="top">typedef std::vector&lt; <a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a6f849e60a8b130075e494a7c388ad9d7">jvm::Args</a></td></tr>
+<tr class="separator:a6f849e60a8b130075e494a7c388ad9d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac46cd5374e459ead4509fec087a4e55b" id="r_ac46cd5374e459ead4509fec087a4e55b"><td class="memItemLeft" align="right" valign="top">typedef std::function&lt; void(<a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;, <a class="el" href="namespacejvm.html#a6f849e60a8b130075e494a7c388ad9d7">Args</a> &amp;, <a class="el" href="structjvm_1_1Frame.html">Frame</a> &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ac46cd5374e459ead4509fec087a4e55b">jvm::Native</a></td></tr>
+<tr class="separator:ac46cd5374e459ead4509fec087a4e55b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9a43419ec1fd3d41da35be5101de5be" id="r_ac9a43419ec1fd3d41da35be5101de5be"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ac9a43419ec1fd3d41da35be5101de5be">jvm::Instruction</a>) (<a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;, <a class="el" href="structjvm_1_1Frame.html">Frame</a> &amp;)</td></tr>
+<tr class="separator:ac9a43419ec1fd3d41da35be5101de5be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:ab6e9734be7dba00e3087bbbcebee8f8a" id="r_ab6e9734be7dba00e3087bbbcebee8f8a"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ab6e9734be7dba00e3087bbbcebee8f8a">jvm::asInt</a> (<a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> s)</td></tr>
+<tr class="separator:ab6e9734be7dba00e3087bbbcebee8f8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4395d46800871d78bde82e8c58773403" id="r_a4395d46800871d78bde82e8c58773403"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a4395d46800871d78bde82e8c58773403">jvm::fromInt</a> (int32_t v)</td></tr>
+<tr class="separator:a4395d46800871d78bde82e8c58773403"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a953be37b559b8da4dd9e37feff512d5d" id="r_a953be37b559b8da4dd9e37feff512d5d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a953be37b559b8da4dd9e37feff512d5d">jvm::asFloat</a> (<a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> s)</td></tr>
+<tr class="separator:a953be37b559b8da4dd9e37feff512d5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9606027f7dae1812ddf186c0207b7d5" id="r_ac9606027f7dae1812ddf186c0207b7d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ac9606027f7dae1812ddf186c0207b7d5">jvm::fromFloat</a> (float v)</td></tr>
+<tr class="separator:ac9606027f7dae1812ddf186c0207b7d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2dd81f27eb2799dcb184e2ed85c5de9" id="r_ad2dd81f27eb2799dcb184e2ed85c5de9"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#ad2dd81f27eb2799dcb184e2ed85c5de9">jvm::asLong</a> (<a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> lo, <a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> hi)</td></tr>
+<tr class="separator:ad2dd81f27eb2799dcb184e2ed85c5de9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a649861b7aeefb7bb0aa7b3b71e6900" id="r_a6a649861b7aeefb7bb0aa7b3b71e6900"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a6a649861b7aeefb7bb0aa7b3b71e6900">jvm::asDouble</a> (<a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> lo, <a class="el" href="namespacejvm.html#ae5b235c628b7aca16cd12325ab4ffda7">Slot</a> hi)</td></tr>
+<tr class="separator:a6a649861b7aeefb7bb0aa7b3b71e6900"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb8fd2060f2c73de623878a731770ecc" id="r_aeb8fd2060f2c73de623878a731770ecc"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#aeb8fd2060f2c73de623878a731770ecc">jvm::bitsOf</a> (int64_t v)</td></tr>
+<tr class="separator:aeb8fd2060f2c73de623878a731770ecc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40c4aef325d9a099a199727b3cc8f3f4" id="r_a40c4aef325d9a099a199727b3cc8f3f4"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a40c4aef325d9a099a199727b3cc8f3f4">jvm::bitsOf</a> (double v)</td></tr>
+<tr class="separator:a40c4aef325d9a099a199727b3cc8f3f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a5c602af1eba5615e61c15c14a9a0d2" id="r_a4a5c602af1eba5615e61c15c14a9a0d2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a4a5c602af1eba5615e61c15c14a9a0d2">jvm::runInterpreter</a> (const std::string &amp;dir, const std::string &amp;mainClass, const std::vector&lt; std::string &gt; &amp;args)</td></tr>
+<tr class="memdesc:a4a5c602af1eba5615e61c15c14a9a0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ponto de entrada do modo interpretador, chamado pelo main.  <br /></td></tr>
+<tr class="separator:a4a5c602af1eba5615e61c15c14a9a0d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a548d208bc566c2e0eaa1f0478e943b34" id="r_a548d208bc566c2e0eaa1f0478e943b34"><td class="memItemLeft" align="right" valign="top">std::u16string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a548d208bc566c2e0eaa1f0478e943b34">jvm::toUtf16</a> (const std::string &amp;s)</td></tr>
+<tr class="memdesc:a548d208bc566c2e0eaa1f0478e943b34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte texto UTF-8 para UTF-16, a codificação das Strings Java.  <br /></td></tr>
+<tr class="separator:a548d208bc566c2e0eaa1f0478e943b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38d52a2da2786b5416dd6b6989e9f1fa" id="r_a38d52a2da2786b5416dd6b6989e9f1fa"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a38d52a2da2786b5416dd6b6989e9f1fa">jvm::toUtf8</a> (const std::u16string &amp;s)</td></tr>
+<tr class="memdesc:a38d52a2da2786b5416dd6b6989e9f1fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte uma String Java (UTF-16) para UTF-8, usado na impressão.  <br /></td></tr>
+<tr class="separator:a38d52a2da2786b5416dd6b6989e9f1fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98701e1712d722cc5631cad7735f8492" id="r_a98701e1712d722cc5631cad7735f8492"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a98701e1712d722cc5631cad7735f8492">jvm::javaNumber</a> (double d, bool isFloat)</td></tr>
+<tr class="memdesc:a98701e1712d722cc5631cad7735f8492"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formata float e double como o Double.toString e o Float.toString do Java.  <br /></td></tr>
+<tr class="separator:a98701e1712d722cc5631cad7735f8492"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32bbb38f12e7a03afde4786cc66707ca" id="r_a32bbb38f12e7a03afde4786cc66707ca"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a32bbb38f12e7a03afde4786cc66707ca">jvm::dotted</a> (std::string s)</td></tr>
+<tr class="memdesc:a32bbb38f12e7a03afde4786cc66707ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Troca '/' por '.' em um nome interno de classe (java/lang/String vira java.lang.String).  <br /></td></tr>
+<tr class="separator:a32bbb38f12e7a03afde4786cc66707ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09da43d0cfb183a7793b50464738b791" id="r_a09da43d0cfb183a7793b50464738b791"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a09da43d0cfb183a7793b50464738b791">jvm::argSlotsOf</a> (const std::string &amp;d)</td></tr>
+<tr class="memdesc:a09da43d0cfb183a7793b50464738b791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conta os slots ocupados pelos parâmetros de um descritor de método.  <br /></td></tr>
+<tr class="separator:a09da43d0cfb183a7793b50464738b791"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38d3e330398a0922326fcb45e4812714" id="r_a38d3e330398a0922326fcb45e4812714"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a38d3e330398a0922326fcb45e4812714">jvm::widthOf</a> (char type)</td></tr>
+<tr class="memdesc:a38d3e330398a0922326fcb45e4812714"><td class="mdescLeft">&#160;</td><td class="mdescRight">Informa quantos slots de 32 bits um tipo ocupa.  <br /></td></tr>
+<tr class="separator:a38d3e330398a0922326fcb45e4812714"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:a192fe27734ccb4cf96bc4b16129afd35" id="r_a192fe27734ccb4cf96bc4b16129afd35"><td class="memItemLeft" align="right" valign="top">const uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a192fe27734ccb4cf96bc4b16129afd35">jvm::ACC_STATIC</a> = 0x0008</td></tr>
+<tr class="separator:a192fe27734ccb4cf96bc4b16129afd35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcf9ad10395b525bf6b5513046c6f543" id="r_afcf9ad10395b525bf6b5513046c6f543"><td class="memItemLeft" align="right" valign="top">const uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#afcf9ad10395b525bf6b5513046c6f543">jvm::ACC_NATIVE</a> = 0x0100</td></tr>
+<tr class="separator:afcf9ad10395b525bf6b5513046c6f543"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42020642ef6bec4b67e0d436f6d19e3e" id="r_a42020642ef6bec4b67e0d436f6d19e3e"><td class="memItemLeft" align="right" valign="top">const uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a42020642ef6bec4b67e0d436f6d19e3e">jvm::ACC_INTERFACE</a> = 0x0200</td></tr>
+<tr class="separator:a42020642ef6bec4b67e0d436f6d19e3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a384a7cf2d75063c6fc77de8fde4f590e" id="r_a384a7cf2d75063c6fc77de8fde4f590e"><td class="memItemLeft" align="right" valign="top">const uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm.html#a384a7cf2d75063c6fc77de8fde4f590e">jvm::ACC_ABSTRACT</a> = 0x0400</td></tr>
+<tr class="separator:a384a7cf2d75063c6fc77de8fde4f590e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

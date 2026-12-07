@@ -1,0 +1,13 @@
+<map id="jvm::instr::wide" name="jvm::instr::wide">
+<area shape="rect" id="Node000001" title="wide: versão de load, store, iinc e ret com índice de 16 bits." alt="" coords="716,5,839,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,31,311,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="702,18,544,18,359,27,311,33,310,28,358,22,544,13,702,13"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1instr.html#a35d40095b00d6b611414cf1243b04b26" title="goto, goto_w, jsr, jsr_w." alt="" coords="543,31,668,56"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="703,32,669,37,668,31,702,26"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,31,112,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,46,112,46,112,41,146,41"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="529,46,311,46,311,41,529,41"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a07711a2e4dd397426992e889ad9acb59" title="Desvios condicionais: if&lt;cond&gt;, if_icmp&lt;cond&gt;, if_acmp&lt;cond&gt;, ifnull, ifnonnull." alt="" coords="359,81,495,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="547,62,473,84,472,79,546,57"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="364,80,284,59,285,54,365,75"/>
+</map>

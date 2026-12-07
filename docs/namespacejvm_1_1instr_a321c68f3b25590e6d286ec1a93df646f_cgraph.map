@@ -1,0 +1,55 @@
+<map id="jvm::instr::convert" name="jvm::instr::convert">
+<area shape="rect" id="Node000001" title="Conversões i2l, i2f, i2d, l2i, l2f, l2d, f2i, f2l, f2d, d2i, d2l, d2f, i2b, i2c, i2s." alt="" coords="5,374,147,399"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aeb8fd2060f2c73de623878a731770ecc" title=" " alt="" coords="461,49,555,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,374,76,310,81,265,89,216,104,165,125,115,154,70,193,34,226,16,262,6,300,3,338,5,410,20,468,41,466,46,408,25,337,10,300,8,263,11,228,21,196,38,158,74,130,118,109,166,95,217,86,266,81,311,80,374"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="216,349,355,374"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,375,202,369,203,374,147,381"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="444,499,572,525"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="90,398,133,441,163,464,196,482,255,500,317,511,377,515,430,515,430,520,377,520,316,516,254,505,194,486,160,468,129,445,86,401"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1Frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5" title=" " alt="" coords="198,398,373,423"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="147,392,185,396,184,402,146,397"/>
+<area shape="rect" id="Node000007" href="$structjvm_1_1Frame.html#a059a590a8494db14f072039337de7c4f" title=" " alt="" coords="205,447,366,473"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="107,397,196,432,223,441,221,446,194,437,105,402"/>
+<area shape="rect" id="Node000009" href="$structjvm_1_1Frame.html#ad33002f373a5cbacc9487e86dc97108a" title=" " alt="" coords="213,549,358,574"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="87,398,128,460,160,496,196,527,222,541,220,546,193,531,156,499,124,463,82,401"/>
+<area shape="rect" id="Node000011" href="$structjvm_1_1Frame.html#a5f8b6c354bf3f4d93a1ce847484ba54f" title=" " alt="" coords="206,598,365,623"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="84,399,97,436,119,486,153,539,173,564,196,585,204,590,201,594,193,589,169,567,148,543,115,489,92,438,79,401"/>
+<area shape="rect" id="Node000013" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="640,174,775,199"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="81,373,96,343,120,305,153,267,193,235,247,209,304,190,362,178,421,170,533,167,626,173,626,178,533,172,422,175,363,183,305,196,249,214,196,240,157,270,125,309,101,346,85,375"/>
+<area shape="rect" id="Node000014" href="$structjvm_1_1Frame.html#aca5a3183f5da028e3f1dd39f73fb3671" title=" " alt="" coords="195,49,376,74"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="76,373,83,320,102,242,117,199,137,157,162,117,193,83,198,79,202,83,196,87,166,121,141,159,122,201,107,243,88,321,81,374"/>
+<area shape="rect" id="Node000016" href="$structjvm_1_1Frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b" title=" " alt="" coords="201,250,369,275"/>
+<area shape="poly" id="edge21_Node000001_Node000016" title=" " alt="" coords="87,372,131,329,161,305,193,284,208,278,210,282,196,289,164,309,134,333,91,376"/>
+<area shape="rect" id="Node000018" href="$structjvm_1_1Frame.html#a80301cfdfed3609e6e327cef4da0d7d2" title=" " alt="" coords="209,299,361,325"/>
+<area shape="poly" id="edge24_Node000001_Node000018" title=" " alt="" coords="103,371,194,333,217,326,219,331,196,338,105,376"/>
+<area shape="rect" id="Node000020" href="$structjvm_1_1Frame.html#a9a6e403a07945e182a4527baa16e77b5" title=" " alt="" coords="202,98,369,123"/>
+<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="77,373,88,330,110,267,144,200,167,168,193,141,213,127,216,131,196,145,171,172,149,203,115,270,94,331,82,375"/>
+<area shape="rect" id="Node000021" href="$namespacejvm_1_1instr.html#a218a848a7a043c78eaef4554e17ac033" title="Converte float/double para int com as regras do Java (f2i, d2i)." alt="" coords="224,647,347,673"/>
+<area shape="poly" id="edge30_Node000001_Node000021" title=" " alt="" coords="82,399,92,444,113,508,147,576,170,607,196,634,213,644,210,649,193,638,166,610,143,579,108,510,87,446,77,400"/>
+<area shape="rect" id="Node000022" href="$namespacejvm_1_1instr.html#a193d8486fcfa4fd07b3d3a4ca2553dd8" title="Converte float/double para long com as regras do Java (f2l, d2l)." alt="" coords="217,697,353,722"/>
+<area shape="poly" id="edge31_Node000001_Node000022" title=" " alt="" coords="81,399,88,452,107,529,122,571,141,612,166,650,196,683,206,691,203,695,193,687,162,653,137,615,117,573,102,530,83,453,76,400"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="353,421,377,432,393,445,402,459,411,472,426,484,439,492,437,497,422,489,407,476,398,462,389,449,375,437,350,426"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#a6a649861b7aeefb7bb0aa7b3b71e6900" title=" " alt="" coords="450,401,566,426"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="373,409,436,410,436,415,373,414"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="341,470,440,494,439,499,340,475"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a953be37b559b8da4dd9e37feff512d5d" title=" " alt="" coords="457,450,559,475"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="366,458,443,459,442,465,366,464"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="343,546,436,525,437,530,344,551"/>
+<area shape="rect" id="Node000010" href="$namespacejvm.html#ab6e9734be7dba00e3087bbbcebee8f8a" title=" " alt="" coords="465,549,551,574"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="358,559,451,559,451,564,358,564"/>
+<area shape="poly" id="edge15_Node000011_Node000004" title=" " alt="" coords="350,595,375,584,389,572,398,560,407,547,423,534,434,527,437,532,425,538,411,550,402,563,393,576,377,589,352,600"/>
+<area shape="rect" id="Node000012" href="$namespacejvm.html#ad2dd81f27eb2799dcb184e2ed85c5de9" title=" " alt="" coords="457,598,559,623"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="365,608,443,608,443,613,365,613"/>
+<area shape="poly" id="edge18_Node000014_Node000002" title=" " alt="" coords="376,59,446,59,446,64,376,64"/>
+<area shape="rect" id="Node000015" href="$structjvm_1_1Frame.html#ab6029afb5f4176d95920733f2233c87d" title=" " alt="" coords="424,98,592,123"/>
+<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="344,71,437,92,436,98,343,77"/>
+<area shape="poly" id="edge20_Node000015_Node000013" title=" " alt="" coords="543,121,661,166,659,171,541,126"/>
+<area shape="poly" id="edge23_Node000016_Node000013" title=" " alt="" coords="355,247,424,235,626,198,627,203,424,240,356,253"/>
+<area shape="rect" id="Node000017" href="$namespacejvm.html#ac9606027f7dae1812ddf186c0207b7d5" title=" " alt="" coords="449,250,567,275"/>
+<area shape="poly" id="edge22_Node000016_Node000017" title=" " alt="" coords="370,260,435,260,435,265,370,265"/>
+<area shape="poly" id="edge26_Node000018_Node000013" title=" " alt="" coords="362,316,414,316,473,313,533,303,591,284,619,269,645,249,685,208,689,212,648,253,622,273,593,289,535,308,474,318,415,322,362,321"/>
+<area shape="rect" id="Node000019" href="$namespacejvm.html#a4395d46800871d78bde82e8c58773403" title=" " alt="" coords="457,351,559,377"/>
+<area shape="poly" id="edge25_Node000018_Node000019" title=" " alt="" coords="341,322,444,346,443,352,340,327"/>
+<area shape="poly" id="edge28_Node000020_Node000002" title=" " alt="" coords="343,95,447,72,448,77,344,101"/>
+<area shape="poly" id="edge29_Node000020_Node000015" title=" " alt="" coords="369,108,410,108,410,113,369,113"/>
+</map>

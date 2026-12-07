@@ -1,0 +1,33 @@
+<map id="jvm::bitsOf" name="jvm::bitsOf">
+<area shape="rect" id="Node000001" title=" " alt="" coords="821,107,916,132"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a90164fbc985951bbbf27f0e2ff280470" title="iastore, lastore, fastore, dastore, aastore, bastore, castore, sastore." alt="" coords="603,5,763,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="841,100,809,76,772,52,726,33,728,28,775,48,812,71,844,96"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a321c68f3b25590e6d286ec1a93df646f" title="Conversões i2l, i2f, i2d, l2i, l2f, l2d, f2i, f2l, f2d, d2i, d2l, d2f, i2b, i2c, i2s." alt="" coords="381,108,522,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="808,122,522,123,522,118,808,117"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#a1483d09c3efd01c022f938025c0a0e48" title="Aritmética e lógica de long: ladd, lsub, lmul, ldiv, lrem, lneg, lshl, lshr, lushr,..." alt="" coords="375,59,528,84"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="808,110,773,105,643,90,528,79,528,74,644,84,774,99,808,105"/>
+<area shape="rect" id="Node000007" href="$structjvm_1_1Frame.html#aca5a3183f5da028e3f1dd39f73fb3671" title=" " alt="" coords="592,207,773,232"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="847,144,814,172,775,198,746,209,744,204,772,193,811,168,843,140"/>
+<area shape="rect" id="Node000011" href="$structjvm_1_1Frame.html#a9a6e403a07945e182a4527baa16e77b5" title=" " alt="" coords="599,157,766,183"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="809,138,731,160,730,155,807,133"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,120,311,145"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="589,16,477,22,417,32,360,48,327,64,297,84,251,122,248,118,294,80,324,59,358,44,416,27,476,17,589,11"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,157,112,183"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="162,151,113,161,112,156,161,146"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="366,128,311,131,311,126,366,123"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="388,90,359,98,277,123,276,117,358,93,387,85"/>
+<area shape="poly" id="edge11_Node000007_Node000005" title=" " alt="" coords="603,204,591,198,575,185,566,171,557,159,543,147,518,136,520,131,545,142,561,155,570,168,579,181,593,193,605,199"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1instr.html#abdf3448df744e0eef95124fb8db1dd6e" title="aconst_null, iconst_*, lconst_*, fconst_*, dconst_*: empilha a constante do próprio opcode." alt="" coords="377,157,525,183"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="609,206,511,185,512,180,610,201"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1instr.html#a958b3911df9a2a762c36908de75cb78c" title="dadd, dsub, dmul, ddiv, drem, dneg." alt="" coords="367,256,536,281"/>
+<area shape="poly" id="edge12_Node000007_Node000009" title=" " alt="" coords="610,237,512,259,511,253,609,232"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1Vm.html#aaa0450f539fee3ae5047cdd0517f9ebd" title="Registra as funções da biblioteca Java simuladas em C++." alt="" coords="359,207,544,232"/>
+<area shape="poly" id="edge14_Node000007_Node000010" title=" " alt="" coords="578,222,544,222,544,217,578,217"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="363,158,309,148,310,143,364,152"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="372,254,357,247,322,223,290,196,245,147,249,144,294,192,325,219,360,242,374,249"/>
+<area shape="poly" id="edge15_Node000010_Node000004" title=" " alt="" coords="345,209,112,179,113,174,346,203"/>
+<area shape="poly" id="edge18_Node000011_Node000005" title=" " alt="" coords="609,157,511,136,512,131,610,152"/>
+<area shape="poly" id="edge19_Node000011_Node000006" title=" " alt="" coords="649,153,600,125,543,98,509,87,511,82,545,93,602,120,651,148"/>
+<area shape="poly" id="edge17_Node000011_Node000008" title=" " alt="" coords="585,173,526,173,526,167,585,167"/>
+<area shape="poly" id="edge20_Node000011_Node000010" title=" " alt="" coords="610,188,512,209,511,204,609,183"/>
+</map>

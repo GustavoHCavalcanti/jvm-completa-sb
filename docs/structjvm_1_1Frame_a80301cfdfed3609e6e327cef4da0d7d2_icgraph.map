@@ -1,0 +1,36 @@
+<map id="jvm::Frame::pushInt" name="jvm::Frame::pushInt">
+<area shape="rect" id="Node000001" title=" " alt="" coords="608,228,760,253"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#adae943ef5dc795f994dd41c8631ecf32" title="arraylength: empilha o length do cabeçalho do array." alt="" coords="393,5,560,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="671,216,655,178,631,131,599,84,558,44,539,33,541,28,562,40,603,81,636,128,660,175,676,214"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a844426d3d0959c20903f768ad7949e92" title="iaload, laload, faload, daload, aaload, baload, caload, saload." alt="" coords="398,55,555,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="667,217,623,155,593,122,559,94,536,82,538,78,561,89,597,118,628,152,671,214"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#aaf69c2470551d34a20de806001a03665" title="bipush: empilha um byte com sinal como int." alt="" coords="409,104,544,129"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="659,220,615,181,559,143,532,132,534,127,561,138,618,177,663,216"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1instr.html#af2662cb365d7d9e01002d37d3dcc9c05" title="lcmp, fcmpl, fcmpg, dcmpl, dcmpg: empilha &#45;1, 0 ou 1." alt="" coords="402,153,551,179"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="641,225,559,193,524,181,525,176,561,187,643,220"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1instr.html#abdf3448df744e0eef95124fb8db1dd6e" title="aconst_null, iconst_*, lconst_*, fconst_*, dconst_*: empilha a constante do próprio opcode." alt="" coords="403,203,551,228"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="594,232,551,227,551,222,594,227"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1instr.html#a321c68f3b25590e6d286ec1a93df646f" title="Conversões i2l, i2f, i2d, l2i, l2f, l2d, f2i, f2l, f2d, d2i, d2l, d2f, i2b, i2c, i2s." alt="" coords="406,252,547,277"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="594,254,548,259,547,254,594,248"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1instr.html#aef000683be193a1b670e2119b8ef8634" title="Aritmética e lógica de int: iadd, isub, imul, idiv, irem, ineg, ishl, ishr, iushr,..." alt="" coords="405,301,548,327"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="640,261,561,291,522,304,520,299,559,286,638,256"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1Vm.html#aaa0450f539fee3ae5047cdd0517f9ebd" title="Registra as funções da biblioteca Java simuladas em C++." alt="" coords="160,352,345,377"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="678,268,663,308,640,357,606,404,585,424,561,440,522,455,480,459,438,454,397,443,323,411,271,380,273,375,325,406,398,438,439,449,480,454,521,450,559,436,582,420,602,400,635,354,658,306,673,266"/>
+<area shape="rect" id="Node000012" href="$namespacejvm_1_1instr.html#a37b21d4356f7b41ced4acf24ca9da463" title="sipush: empilha um short com sinal como int." alt="" coords="409,351,544,376"/>
+<area shape="poly" id="edge18_Node000001_Node000012" title=" " alt="" coords="661,265,617,303,561,340,531,353,528,348,559,336,614,299,658,261"/>
+<area shape="rect" id="Node000013" href="$namespacejvm_1_1instr.html#a82bfe5393a8541152bbecfcebfdeb886" title="checkcast e instanceof." alt="" coords="396,400,557,425"/>
+<area shape="poly" id="edge20_Node000001_Node000013" title=" " alt="" coords="671,266,627,328,597,361,561,390,536,402,533,397,559,385,593,357,623,324,666,263"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="177,228,328,253"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="404,39,395,44,370,65,347,89,308,142,279,192,262,229,257,227,274,190,303,139,342,86,366,61,392,40,401,34"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,328,112,353"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="216,262,86,330,83,325,213,258"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="406,88,395,94,352,126,315,164,265,229,260,226,311,161,348,122,392,89,403,83"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="410,136,395,143,358,164,323,188,270,230,267,226,320,183,355,159,392,138,408,131"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="418,185,394,193,288,230,286,225,392,187,416,180"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="389,228,328,235,328,230,388,223"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="392,258,328,251,328,246,393,253"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="419,300,392,291,289,256,291,251,394,286,421,295"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="146,354,112,350,112,345,147,349"/>
+<area shape="poly" id="edge19_Node000012_Node000003" title=" " alt="" coords="412,349,392,340,320,297,267,256,271,251,323,292,395,336,414,344"/>
+<area shape="poly" id="edge21_Node000013_Node000003" title=" " alt="" coords="406,397,392,389,264,256,268,252,395,385,409,393"/>
+</map>

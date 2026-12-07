@@ -1,0 +1,5 @@
+<map id="jvm::instr::storeLocal" name="jvm::instr::storeLocal">
+<area shape="rect" id="Node000001" title="Tira um valor da pilha e grava na variável local." alt="" coords="5,5,164,31"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="212,5,340,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,15,198,15,198,21,164,21"/>
+</map>

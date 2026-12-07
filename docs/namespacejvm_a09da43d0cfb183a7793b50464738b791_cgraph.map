@@ -1,0 +1,5 @@
+<map id="jvm::argSlotsOf" name="jvm::argSlotsOf">
+<area shape="rect" id="Node000001" title="Conta os slots ocupados pelos parâmetros de um descritor de método." alt="" coords="5,5,128,31"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a38d3e330398a0922326fcb45e4812714" title="Informa quantos slots de 32 bits um tipo ocupa." alt="" coords="176,5,283,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,15,162,15,162,21,128,21"/>
+</map>

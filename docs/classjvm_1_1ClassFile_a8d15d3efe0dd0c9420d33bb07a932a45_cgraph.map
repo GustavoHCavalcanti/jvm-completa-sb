@@ -1,0 +1,5 @@
+<map id="jvm::ClassFile::utf8" name="jvm::ClassFile::utf8">
+<area shape="rect" id="Node000001" title="Texto de uma entrada Utf8 do pool." alt="" coords="5,5,152,31"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ClassFile.html#a4f35e6d316d84f97a3e62d4595d9d83b" title="Acessa uma entrada do pool conferindo índice e tag." alt="" coords="200,5,355,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,15,186,15,186,21,152,21"/>
+</map>

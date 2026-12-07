@@ -1,0 +1,16 @@
+<map id="jvm::instr::wide" name="jvm::instr::wide">
+<area shape="rect" id="Node000001" title="wide: versão de load, store, iinc e ret com índice de 16 bits." alt="" coords="5,80,128,105"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#ae6760490c0f7a93fc5dc3f30ed8cd9d9" title="Copia uma variável local para a pilha de operandos." alt="" coords="178,5,333,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,78,175,40,195,32,197,37,177,44,94,82"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1instr.html#a659e5f5b72d6b3ec466d5ff174baabee" title="Lê um operando de 2 bytes com sinal (deslocamento de desvio)." alt="" coords="202,55,309,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="128,82,187,74,188,79,129,87"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#aff768a42aafda8af8d091da26eda9d07" title="Lê um operando de 2 bytes do bytecode." alt="" coords="396,80,504,105"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="128,90,382,90,382,95,128,95"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#aa45355ff634eca7029a5d90c809eff85" title="Tira um valor da pilha e grava na variável local." alt="" coords="176,156,335,181"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="100,103,211,148,209,153,98,108"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="383,5,517,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="333,15,369,15,369,21,333,21"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="309,72,383,81,382,87,309,77"/>
+<area shape="rect" id="Node000007" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="386,156,514,181"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="335,166,372,166,372,171,335,171"/>
+</map>

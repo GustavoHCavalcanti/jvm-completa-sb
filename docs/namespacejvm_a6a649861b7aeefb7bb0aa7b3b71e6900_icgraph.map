@@ -1,0 +1,23 @@
+<map id="jvm::asDouble" name="jvm::asDouble">
+<area shape="rect" id="Node000001" title=" " alt="" coords="815,56,931,81"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1Vm.html#a0b624901370d462bde27eee59fd4969e" title="Converte um valor da pilha em texto, como o Java faz no println e na concatenação." alt="" coords="597,5,762,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="810,55,728,33,729,28,811,50"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1Vm.html#aaa0450f539fee3ae5047cdd0517f9ebd" title="Registra as funções da biblioteca Java simuladas em C++." alt="" coords="359,8,544,33"/>
+<area shape="poly" id="edge12_Node000001_Node000003" title=" " alt="" coords="801,66,592,45,530,36,531,31,592,39,801,60"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1Frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5" title=" " alt="" coords="592,107,767,132"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="811,87,729,109,728,104,810,82"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="583,22,544,22,544,17,583,16"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1Vm.html#a15674d026d9f7a61dfd4843af2410d9d" title="Cria a máquina virtual: heap com a posição 0 reservada para null, classes simuladas,..." alt="" coords="5,57,112,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="346,37,113,66,112,61,345,31"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#af2662cb365d7d9e01002d37d3dcc9c05" title="lcmp, fcmpl, fcmpg, dcmpl, dcmpg: empilha &#45;1, 0 ou 1." alt="" coords="377,57,526,83"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="606,106,510,85,511,80,607,101"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1instr.html#a321c68f3b25590e6d286ec1a93df646f" title="Conversões i2l, i2f, i2d, l2i, l2f, l2d, f2i, f2l, f2d, d2i, d2l, d2f, i2b, i2c, i2s." alt="" coords="381,107,522,132"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="578,122,522,122,522,117,578,117"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1instr.html#a958b3911df9a2a762c36908de75cb78c" title="dadd, dsub, dmul, ddiv, drem, dneg." alt="" coords="367,156,536,181"/>
+<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="607,138,511,159,510,153,606,132"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1Vm.html#a9952f6f9c27782ebbbc7625fc02df137" title="Monta a tabela de despacho: tabela[opcode] = função da instrução." alt="" coords="160,83,311,108"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="363,83,311,89,311,84,363,78"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="146,85,112,80,113,75,147,80"/>
+<area shape="poly" id="edge9_Node000008_Node000007" title=" " alt="" coords="367,113,310,106,311,101,367,107"/>
+<area shape="poly" id="edge11_Node000009_Node000007" title=" " alt="" coords="383,155,358,147,264,111,266,106,360,142,385,150"/>
+</map>

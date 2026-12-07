@@ -1,0 +1,263 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM - Software Básico: Refência do Namespace jvm::lib</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM - Software Básico
+   </div>
+   <div id="projectbrief">Leitor-exibidor e interpretador de bytecode Java em C++11</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespacejvm.html">jvm</a></li><li class="navelem"><a class="el" href="namespacejvm_1_1lib.html">lib</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Refência do Namespace jvm::lib</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a5addf0c8aea336a57704d59a0ee49ae0" id="r_a5addf0c8aea336a57704d59a0ee49ae0"><td class="memItemLeft" align="right" valign="top">std::u16string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm_1_1lib.html#a5addf0c8aea336a57704d59a0ee49ae0">changeCase</a> (std::u16string s, bool upper)</td></tr>
+<tr class="memdesc:a5addf0c8aea336a57704d59a0ee49ae0"><td class="mdescLeft">&#160;</td><td class="mdescRight">toUpperCase/toLowerCase para letras sem e com acento (ASCII e Latin-1).  <br /></td></tr>
+<tr class="separator:a5addf0c8aea336a57704d59a0ee49ae0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7a6767bfe9d67961b7245730bc2aa68" id="r_af7a6767bfe9d67961b7245730bc2aa68"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm_1_1lib.html#af7a6767bfe9d67961b7245730bc2aa68">checkIndex</a> (<a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;vm, int32_t index, size_t length)</td></tr>
+<tr class="memdesc:af7a6767bfe9d67961b7245730bc2aa68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confere um índice de String e lança StringIndexOutOfBoundsException se estiver fora.  <br /></td></tr>
+<tr class="separator:af7a6767bfe9d67961b7245730bc2aa68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f03aa10a362f35eb5ae14f4ce7c161f" id="r_a6f03aa10a362f35eb5ae14f4ce7c161f"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacejvm_1_1lib.html#a6f03aa10a362f35eb5ae14f4ce7c161f">parseInt</a> (<a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;vm, <a class="el" href="namespacejvm.html#ac17f994ed496660f49d410263e7d8b5a">Ref</a> r)</td></tr>
+<tr class="memdesc:a6f03aa10a362f35eb5ae14f4ce7c161f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integer.parseInt: sinal opcional e dígitos, conferindo estouro.  <br /></td></tr>
+<tr class="separator:a6f03aa10a362f35eb5ae14f4ce7c161f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Funções</h2>
+<a id="a5addf0c8aea336a57704d59a0ee49ae0" name="a5addf0c8aea336a57704d59a0ee49ae0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5addf0c8aea336a57704d59a0ee49ae0">&#9670;&#160;</a></span>changeCase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::u16string jvm::lib::changeCase </td>
+          <td>(</td>
+          <td class="paramtype">std::u16string&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>upper</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>toUpperCase/toLowerCase para letras sem e com acento (ASCII e Latin-1). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>texto </td></tr>
+    <tr><td class="paramname">upper</td><td>true para maiúsculas </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o texto convertido </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="natives_8cpp_source.html#l00021">21</a> do arquivo <a class="el" href="natives_8cpp_source.html">natives.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="namespacejvm_1_1lib_a5addf0c8aea336a57704d59a0ee49ae0_icgraph.svg" width="558" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af7a6767bfe9d67961b7245730bc2aa68" name="af7a6767bfe9d67961b7245730bc2aa68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7a6767bfe9d67961b7245730bc2aa68">&#9670;&#160;</a></span>checkIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::lib::checkIndex </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;&#160;</td>
+          <td class="paramname"><em>vm</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32_t&#160;</td>
+          <td class="paramname"><em>index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>length</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Confere um índice de String e lança StringIndexOutOfBoundsException se estiver fora. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vm</td><td>máquina virtual </td></tr>
+    <tr><td class="paramname">index</td><td>índice </td></tr>
+    <tr><td class="paramname">length</td><td>tamanho do texto </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="natives_8cpp_source.html#l00037">37</a> do arquivo <a class="el" href="natives_8cpp_source.html">natives.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="vm_8cpp_source.html#l00603">jvm::Vm::throwNew()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="namespacejvm_1_1lib_af7a6767bfe9d67961b7245730bc2aa68_cgraph.svg" width="100%" height="589"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="namespacejvm_1_1lib_af7a6767bfe9d67961b7245730bc2aa68_icgraph.svg" width="552" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6f03aa10a362f35eb5ae14f4ce7c161f" name="a6f03aa10a362f35eb5ae14f4ce7c161f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f03aa10a362f35eb5ae14f4ce7c161f">&#9670;&#160;</a></span>parseInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t jvm::lib::parseInt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjvm_1_1Vm.html">Vm</a> &amp;&#160;</td>
+          <td class="paramname"><em>vm</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#ac17f994ed496660f49d410263e7d8b5a">Ref</a>&#160;</td>
+          <td class="paramname"><em>r</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Integer.parseInt: sinal opcional e dígitos, conferindo estouro. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vm</td><td>máquina virtual </td></tr>
+    <tr><td class="paramname">r</td><td>String com o número </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o número </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="natives_8cpp_source.html#l00048">48</a> do arquivo <a class="el" href="natives_8cpp_source.html">natives.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="vm_8cpp_source.html#l00594">jvm::Vm::textOf()</a>, <a class="el" href="vm_8cpp_source.html#l00603">jvm::Vm::throwNew()</a> e <a class="el" href="vm_8cpp_source.html#l00111">jvm::toUtf8()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="natives_8cpp_source.html#l00074">jvm::Vm::registerNatives()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="namespacejvm_1_1lib_a6f03aa10a362f35eb5ae14f4ce7c161f_cgraph.svg" width="100%" height="589"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="namespacejvm_1_1lib_a6f03aa10a362f35eb5ae14f4ce7c161f_icgraph.svg" width="531" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

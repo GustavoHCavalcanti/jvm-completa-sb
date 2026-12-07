@@ -1,0 +1,15 @@
+digraph fluxo {
+  rankdir=TB; node [shape=box, style="rounded,filled", fillcolor="#eef4f1", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9];
+  main -> runInterpreter -> runMain;
+  runMain -> loadClass [label="classe principal"];
+  loadClass -> ClassFile [label="lê .class"];
+  runMain -> run;
+  run -> tabela [label="tabela[opcode]"];
+  tabela -> invokeOp; tabela -> "getfield / new / iadd ...";
+  invokeOp -> findMethod -> invoke;
+  invoke -> pushFrame [label="método Java"];
+  invoke -> natives [label="simulado em C++"];
+  run -> unwind [label="exceção"];
+  natives [label="registerNatives\n(println, String...)"];
+}

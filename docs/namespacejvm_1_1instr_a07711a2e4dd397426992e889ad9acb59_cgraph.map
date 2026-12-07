@@ -1,0 +1,35 @@
+<map id="jvm::instr::branch" name="jvm::instr::branch">
+<area shape="rect" id="Node000001" title="Desvios condicionais: if&lt;cond&gt;, if_icmp&lt;cond&gt;, if_acmp&lt;cond&gt;, ifnull, ifnonnull." alt="" coords="5,125,141,151"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1instr.html#a35d40095b00d6b611414cf1243b04b26" title="goto, goto_w, jsr, jsr_w." alt="" coords="199,125,325,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,135,186,135,186,141,142,141"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1instr.html#a97ed99488ae1ac310903b468af36b7fd" title="Lê o opcode da instrução atual." alt="" coords="383,24,521,49"/>
+<area shape="poly" id="edge15_Node000001_Node000003" title=" " alt="" coords="121,123,390,50,391,56,123,128"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1instr.html#a659e5f5b72d6b3ec466d5ff174baabee" title="Lê um operando de 2 bytes com sinal (deslocamento de desvio)." alt="" coords="595,25,702,51"/>
+<area shape="poly" id="edge20_Node000001_Node000005" title=" " alt="" coords="91,123,134,95,188,66,283,29,326,18,382,9,452,3,522,9,586,20,585,25,521,14,452,8,383,14,327,23,284,34,190,71,137,100,94,127"/>
+<area shape="rect" id="Node000011" href="$structjvm_1_1Frame.html#adaae5ba52910d0509a5967d74d2967d4" title=" " alt="" coords="779,328,907,353"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="104,148,182,182,296,227,430,273,570,311,672,328,766,336,765,341,671,333,569,317,429,278,294,232,180,187,102,153"/>
+<area shape="rect" id="Node000012" href="$structjvm_1_1Frame.html#ad33002f373a5cbacc9487e86dc97108a" title=" " alt="" coords="189,379,335,404"/>
+<area shape="poly" id="edge17_Node000001_Node000012" title=" " alt="" coords="81,150,93,189,115,244,148,304,168,332,191,357,209,370,206,375,188,361,164,336,143,307,110,247,88,191,76,152"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="283,123,381,66,408,53,411,58,384,71,285,128"/>
+<area shape="rect" id="Node000004" href="$structjvm_1_1Frame.html#af1684d2f39675fd20bea591085dd97bc" title=" " alt="" coords="776,201,911,227"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="279,149,324,182,353,198,383,210,433,222,484,230,586,236,682,232,762,224,763,229,682,238,586,241,483,235,432,227,382,215,350,203,321,186,276,153"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="310,123,382,103,583,52,585,57,383,109,311,128"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1instr.html#ae2b95331298712cc8eb72db547e3b975" title="Lê um operando de 4 bytes com sinal (switch e goto_w)." alt="" coords="595,75,702,100"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="325,128,521,103,581,95,582,100,522,109,325,133"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1instr.html#ac05f21453a9829f61586cecfeee2bc67" title="wide: versão de load, store, iinc e ret com índice de 16 bits." alt="" coords="391,176,513,201"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="311,148,391,170,390,175,310,153"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1instr.html#aff768a42aafda8af8d091da26eda9d07" title="Lê um operando de 2 bytes do bytecode." alt="" coords="789,75,897,100"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="700,48,780,69,778,74,699,53"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="702,85,776,85,776,90,702,90"/>
+<area shape="poly" id="edge11_Node000008_Node000005" title=" " alt="" coords="462,174,514,112,544,81,568,60,581,53,584,57,571,64,547,84,518,116,466,178"/>
+<area shape="poly" id="edge14_Node000008_Node000006" title=" " alt="" coords="501,173,779,101,780,106,503,179"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1instr.html#ae6760490c0f7a93fc5dc3f30ed8cd9d9" title="Copia uma variável local para a pilha de operandos." alt="" coords="571,176,726,201"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="514,186,558,186,558,191,514,191"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1instr.html#aa45355ff634eca7029a5d90c809eff85" title="Tira um valor da pilha e grava na variável local." alt="" coords="569,277,728,303"/>
+<area shape="poly" id="edge12_Node000008_Node000010" title=" " alt="" coords="479,199,612,269,609,273,477,204"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="727,196,763,201,762,206,726,201"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="699,300,781,322,780,327,698,305"/>
+<area shape="poly" id="edge19_Node000012_Node000011" title=" " alt="" coords="312,401,383,414,452,419,521,414,594,403,666,387,788,355,789,360,668,393,595,408,522,419,452,424,382,419,311,407"/>
+<area shape="rect" id="Node000013" href="$namespacejvm.html#ab6e9734be7dba00e3087bbbcebee8f8a" title=" " alt="" coords="409,379,495,404"/>
+<area shape="poly" id="edge18_Node000012_Node000013" title=" " alt="" coords="335,389,394,389,394,394,335,394"/>
+</map>

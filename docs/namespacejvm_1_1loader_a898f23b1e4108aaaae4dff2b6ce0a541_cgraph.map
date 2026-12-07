@@ -1,0 +1,17 @@
+<map id="jvm::loader::parseCode" name="jvm::loader::parseCode">
+<area shape="rect" id="Node000001" title="Lê do atributo Code o bytecode, max_stack, max_locals e a tabela de exceções (JVMS 4...." alt="" coords="5,56,179,81"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1ByteReader.html#abac79b1a22f8cb26657dc045009d15a3" title=" " alt="" coords="429,5,604,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,54,226,47,415,26,416,31,227,53,179,59"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1ByteReader.html#a3d5d20e1303cc630409595109dbf8c67" title=" " alt="" coords="439,56,594,81"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="179,66,426,66,426,71,179,71"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1ByteReader.html#a53b1b5f790945c08601681a944707300" title=" " alt="" coords="227,107,381,132"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="147,79,238,101,237,106,146,84"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1ByteReader.html#ace5fbcb45f4fb6743241059ed1dd5d6e" title=" " alt="" coords="855,31,1025,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="604,21,841,35,841,40,604,26"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1ByteReader.html#adfba8dee778b52d61c92b876e78570ff" title=" " alt="" coords="1073,31,1279,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1026,41,1060,41,1060,46,1026,46"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1ByteReader.html#a13b21db320e74e9819125b94f2679feb" title=" " alt="" coords="652,56,807,81"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="594,66,639,66,639,71,594,71"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="807,57,841,53,841,58,807,62"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="358,104,449,82,450,87,359,109"/>
+</map>

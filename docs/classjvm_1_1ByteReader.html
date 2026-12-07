@@ -1,0 +1,500 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM - Software Básico: Referência da Classe jvm::ByteReader</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM - Software Básico
+   </div>
+   <div id="projectbrief">Leitor-exibidor e interpretador de bytecode Java em C++11</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespacejvm.html">jvm</a></li><li class="navelem"><a class="el" href="classjvm_1_1ByteReader.html">ByteReader</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Membros Públicos</a> &#124;
+<a href="#pri-methods">Membros privados</a> &#124;
+<a href="#pri-attribs">Atributos Privados</a> &#124;
+<a href="classjvm_1_1ByteReader-members.html">Lista de todos os Membros</a>  </div>
+  <div class="headertitle"><div class="title">Referência da Classe jvm::ByteReader</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Lê números big-endian de um trecho de bytes, conferindo se não passa do fim.  
+ <a href="classjvm_1_1ByteReader.html#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a284aab5b68b319b67cbf231a4dd9563e" id="r_a284aab5b68b319b67cbf231a4dd9563e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a284aab5b68b319b67cbf231a4dd9563e">ByteReader</a> (const std::vector&lt; uint8_t &gt; &amp;data)</td></tr>
+<tr class="separator:a284aab5b68b319b67cbf231a4dd9563e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfba8dee778b52d61c92b876e78570ff" id="r_adfba8dee778b52d61c92b876e78570ff"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#adfba8dee778b52d61c92b876e78570ff">remaining</a> () const</td></tr>
+<tr class="separator:adfba8dee778b52d61c92b876e78570ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13b21db320e74e9819125b94f2679feb" id="r_a13b21db320e74e9819125b94f2679feb"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a13b21db320e74e9819125b94f2679feb">u1</a> ()</td></tr>
+<tr class="separator:a13b21db320e74e9819125b94f2679feb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d5d20e1303cc630409595109dbf8c67" id="r_a3d5d20e1303cc630409595109dbf8c67"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a3d5d20e1303cc630409595109dbf8c67">u2</a> ()</td></tr>
+<tr class="separator:a3d5d20e1303cc630409595109dbf8c67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53b1b5f790945c08601681a944707300" id="r_a53b1b5f790945c08601681a944707300"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a53b1b5f790945c08601681a944707300">u4</a> ()</td></tr>
+<tr class="separator:a53b1b5f790945c08601681a944707300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaccd7b9c4958e52e4c04adc47ab4e074" id="r_aaccd7b9c4958e52e4c04adc47ab4e074"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#aaccd7b9c4958e52e4c04adc47ab4e074">u8</a> ()</td></tr>
+<tr class="separator:aaccd7b9c4958e52e4c04adc47ab4e074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abac79b1a22f8cb26657dc045009d15a3" id="r_abac79b1a22f8cb26657dc045009d15a3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#abac79b1a22f8cb26657dc045009d15a3">bytes</a> (size_t n)</td></tr>
+<tr class="separator:abac79b1a22f8cb26657dc045009d15a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:ace5fbcb45f4fb6743241059ed1dd5d6e" id="r_ace5fbcb45f4fb6743241059ed1dd5d6e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#ace5fbcb45f4fb6743241059ed1dd5d6e">need</a> (size_t n) const</td></tr>
+<tr class="separator:ace5fbcb45f4fb6743241059ed1dd5d6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:a5c253c46fef43a4cd6eebbc45635feda" id="r_a5c253c46fef43a4cd6eebbc45635feda"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; uint8_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a5c253c46fef43a4cd6eebbc45635feda">data_</a></td></tr>
+<tr class="separator:a5c253c46fef43a4cd6eebbc45635feda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bf7fbb8b99aaf5467316486065944f9" id="r_a0bf7fbb8b99aaf5467316486065944f9"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjvm_1_1ByteReader.html#a0bf7fbb8b99aaf5467316486065944f9">pos_</a></td></tr>
+<tr class="separator:a0bf7fbb8b99aaf5467316486065944f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Lê números big-endian de um trecho de bytes, conferindo se não passa do fim. </p>
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00013">13</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+</div><h2 class="groupheader">Construtores e Destrutores</h2>
+<a id="a284aab5b68b319b67cbf231a4dd9563e" name="a284aab5b68b319b67cbf231a4dd9563e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a284aab5b68b319b67cbf231a4dd9563e">&#9670;&#160;</a></span>ByteReader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::ByteReader::ByteReader </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; uint8_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>data</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00015">15</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="abac79b1a22f8cb26657dc045009d15a3" name="abac79b1a22f8cb26657dc045009d15a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abac79b1a22f8cb26657dc045009d15a3">&#9670;&#160;</a></span>bytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; uint8_t &gt; jvm::ByteReader::bytes </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00033">33</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00041">data_</a>, <a class="el" href="classfile_8hpp_source.html#l00043">need()</a> e <a class="el" href="classfile_8hpp_source.html#l00042">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="vm_8cpp_source.html#l00020">jvm::loader::parseCode()</a>, <a class="el" href="viewer_8cpp_source.html#l00318">jvm::ClassFile::printCode()</a>, <a class="el" href="classfile_8cpp_source.html#l00253">jvm::ClassFile::readAttributes()</a> e <a class="el" href="classfile_8cpp_source.html#l00168">jvm::ClassFile::readConstantPool()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_abac79b1a22f8cb26657dc045009d15a3_cgraph.svg" width="658" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_abac79b1a22f8cb26657dc045009d15a3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ace5fbcb45f4fb6743241059ed1dd5d6e" name="ace5fbcb45f4fb6743241059ed1dd5d6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace5fbcb45f4fb6743241059ed1dd5d6e">&#9670;&#160;</a></span>need()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ByteReader::need </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00043">43</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00016">remaining()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="classfile_8hpp_source.html#l00033">bytes()</a> e <a class="el" href="classfile_8hpp_source.html#l00017">u1()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_ace5fbcb45f4fb6743241059ed1dd5d6e_cgraph.svg" width="435" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_ace5fbcb45f4fb6743241059ed1dd5d6e_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="adfba8dee778b52d61c92b876e78570ff" name="adfba8dee778b52d61c92b876e78570ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfba8dee778b52d61c92b876e78570ff">&#9670;&#160;</a></span>remaining()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t jvm::ByteReader::remaining </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00016">16</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00041">data_</a> e <a class="el" href="classfile_8hpp_source.html#l00042">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="viewer_8cpp_source.html#l00119">jvm::viewer::checkEnd()</a>, <a class="el" href="classfile_8hpp_source.html#l00043">need()</a>, <a class="el" href="classfile_8cpp_source.html#l00135">jvm::ClassFile::parse()</a>, <a class="el" href="viewer_8cpp_source.html#l00318">jvm::ClassFile::printCode()</a> e <a class="el" href="classfile_8cpp_source.html#l00253">jvm::ClassFile::readAttributes()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_adfba8dee778b52d61c92b876e78570ff_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a13b21db320e74e9819125b94f2679feb" name="a13b21db320e74e9819125b94f2679feb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13b21db320e74e9819125b94f2679feb">&#9670;&#160;</a></span>u1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t jvm::ByteReader::u1 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00017">17</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00041">data_</a>, <a class="el" href="classfile_8hpp_source.html#l00043">need()</a> e <a class="el" href="classfile_8hpp_source.html#l00042">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="viewer_8cpp_source.html#l00203">jvm::ClassFile::printAttributes()</a>, <a class="el" href="viewer_8cpp_source.html#l00551">jvm::ClassFile::printElementValue()</a>, <a class="el" href="viewer_8cpp_source.html#l00442">jvm::ClassFile::printStackMap()</a>, <a class="el" href="viewer_8cpp_source.html#l00584">jvm::ClassFile::printTypeAnnotation()</a>, <a class="el" href="viewer_8cpp_source.html#l00498">jvm::ClassFile::printVerificationType()</a>, <a class="el" href="classfile_8cpp_source.html#l00168">jvm::ClassFile::readConstantPool()</a> e <a class="el" href="classfile_8hpp_source.html#l00021">u2()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a13b21db320e74e9819125b94f2679feb_cgraph.svg" width="638" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a13b21db320e74e9819125b94f2679feb_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3d5d20e1303cc630409595109dbf8c67" name="a3d5d20e1303cc630409595109dbf8c67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d5d20e1303cc630409595109dbf8c67">&#9670;&#160;</a></span>u2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t jvm::ByteReader::u2 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00021">21</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00017">u1()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="vm_8cpp_source.html#l00267">jvm::Vm::loadClass()</a>, <a class="el" href="classfile_8cpp_source.html#l00135">jvm::ClassFile::parse()</a>, <a class="el" href="vm_8cpp_source.html#l00020">jvm::loader::parseCode()</a>, <a class="el" href="viewer_8cpp_source.html#l00534">jvm::ClassFile::printAnnotation()</a>, <a class="el" href="viewer_8cpp_source.html#l00519">jvm::ClassFile::printAnnotations()</a>, <a class="el" href="viewer_8cpp_source.html#l00203">jvm::ClassFile::printAttributes()</a>, <a class="el" href="viewer_8cpp_source.html#l00318">jvm::ClassFile::printCode()</a>, <a class="el" href="viewer_8cpp_source.html#l00551">jvm::ClassFile::printElementValue()</a>, <a class="el" href="viewer_8cpp_source.html#l00442">jvm::ClassFile::printStackMap()</a>, <a class="el" href="viewer_8cpp_source.html#l00584">jvm::ClassFile::printTypeAnnotation()</a>, <a class="el" href="viewer_8cpp_source.html#l00498">jvm::ClassFile::printVerificationType()</a>, <a class="el" href="classfile_8cpp_source.html#l00253">jvm::ClassFile::readAttributes()</a>, <a class="el" href="classfile_8cpp_source.html#l00168">jvm::ClassFile::readConstantPool()</a>, <a class="el" href="classfile_8cpp_source.html#l00235">jvm::ClassFile::readMembers()</a> e <a class="el" href="classfile_8hpp_source.html#l00025">u4()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a3d5d20e1303cc630409595109dbf8c67_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a3d5d20e1303cc630409595109dbf8c67_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a53b1b5f790945c08601681a944707300" name="a53b1b5f790945c08601681a944707300"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53b1b5f790945c08601681a944707300">&#9670;&#160;</a></span>u4()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t jvm::ByteReader::u4 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00025">25</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00021">u2()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="classfile_8cpp_source.html#l00135">jvm::ClassFile::parse()</a>, <a class="el" href="vm_8cpp_source.html#l00020">jvm::loader::parseCode()</a>, <a class="el" href="viewer_8cpp_source.html#l00318">jvm::ClassFile::printCode()</a>, <a class="el" href="classfile_8cpp_source.html#l00253">jvm::ClassFile::readAttributes()</a>, <a class="el" href="classfile_8cpp_source.html#l00168">jvm::ClassFile::readConstantPool()</a> e <a class="el" href="classfile_8hpp_source.html#l00029">u8()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a53b1b5f790945c08601681a944707300_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_a53b1b5f790945c08601681a944707300_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aaccd7b9c4958e52e4c04adc47ab4e074" name="aaccd7b9c4958e52e4c04adc47ab4e074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaccd7b9c4958e52e4c04adc47ab4e074">&#9670;&#160;</a></span>u8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t jvm::ByteReader::u8 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00029">29</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="classfile_8hpp_source.html#l00025">u4()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="classfile_8cpp_source.html#l00168">jvm::ClassFile::readConstantPool()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_aaccd7b9c4958e52e4c04adc47ab4e074_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classjvm_1_1ByteReader_aaccd7b9c4958e52e4c04adc47ab4e074_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Atributos</h2>
+<a id="a5c253c46fef43a4cd6eebbc45635feda" name="a5c253c46fef43a4cd6eebbc45635feda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c253c46fef43a4cd6eebbc45635feda">&#9670;&#160;</a></span>data_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt;uint8_t&gt;&amp; jvm::ByteReader::data_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00041">41</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="classfile_8hpp_source.html#l00033">bytes()</a>, <a class="el" href="classfile_8hpp_source.html#l00016">remaining()</a> e <a class="el" href="classfile_8hpp_source.html#l00017">u1()</a>.</p>
+
+</div>
+</div>
+<a id="a0bf7fbb8b99aaf5467316486065944f9" name="a0bf7fbb8b99aaf5467316486065944f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bf7fbb8b99aaf5467316486065944f9">&#9670;&#160;</a></span>pos_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t jvm::ByteReader::pos_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="classfile_8hpp_source.html#l00042">42</a> do arquivo <a class="el" href="classfile_8hpp_source.html">classfile.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="classfile_8hpp_source.html#l00033">bytes()</a>, <a class="el" href="classfile_8hpp_source.html#l00016">remaining()</a> e <a class="el" href="classfile_8hpp_source.html#l00017">u1()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir do seguinte arquivo:<ul>
+<li>include/<a class="el" href="classfile_8hpp_source.html">classfile.hpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>
